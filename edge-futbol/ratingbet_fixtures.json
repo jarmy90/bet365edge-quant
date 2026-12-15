@@ -1,2127 +1,202 @@
 {
   "version": "ratingbet-fixtures-v1",
   "fuente": {
-    "generadoEnUtc": "2026-12-14T19:44:43.972Z",
-    "generadoEnMadrid": "lunes, 14 de diciembre de 2026, 20:44:43",
+    "generadoEnUtc": "2026-12-15T15:30:47.657Z",
+    "generadoEnMadrid": "martes, 15 de diciembre de 2026, 16:30:47",
     "zonaHorariaNegocio": "Europe/Madrid",
     "margenMinutos": 30,
     "ventanaMaxDias": 14,
     "fechas": [
-      "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "lineas": [
       "1.5",
       "2.5"
     ],
-    "totalPartidos": 52,
-    "totalCapturadosBrutos": 62,
-    "descartados": 10,
+    "totalPartidos": 66,
+    "totalCapturadosBrutos": 106,
+    "descartados": 40,
     "muestraDescartados": [
       {
-        "clave": "juventus-2-vs-monza",
-        "local": "Juventus",
-        "visitante": "Monza",
+        "clave": "levski-sofia-vs-ludogorets-razgrad",
+        "local": "Levski Sofia",
+        "visitante": "Ludogorets Razgrad",
+        "hora": "10:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "express-fc-vs-ura-fc",
+        "local": "Express FC",
+        "visitante": "URA FC",
+        "hora": "10:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "al-ahli-jeddah-vs-al-ettifaq",
+        "local": "Al Ahli",
+        "visitante": "Al-Ettifaq",
+        "hora": "11:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "omonia-aradippou-vs-omonia-nicosia",
+        "local": "Omonia Aradippou",
+        "visitante": "Omonia Nicosia",
+        "hora": "11:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "concordia-chiajna-vs-steaua-bucuresti",
+        "local": "Concordia Chiajna",
+        "visitante": "Steaua Bucuresti",
+        "hora": "11:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "kaizer-chiefs-vs-ts-galaxy",
+        "local": "Kaizer Chiefs",
+        "visitante": "TS Galaxy",
+        "hora": "11:30",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "maritzburg-united-vs-marumo-gallants",
+        "local": "Durban City",
+        "visitante": "Marumo Gallants",
+        "hora": "11:30",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "milford-fc-vs-stellenbosch",
+        "local": "Milford FC",
+        "visitante": "Stellenbosch",
+        "hora": "11:30",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "kruger-united-vs-supersport-united",
+        "local": "Kruger United",
+        "visitante": "Siwelele",
+        "hora": "11:30",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "amazulu-fc-vs-chippa-united",
+        "local": "AmaZulu FC",
+        "visitante": "Chippa United",
+        "hora": "11:30",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "ceramica-cleopatra-vs-wadi-degla-fc",
+        "local": "Ceramica Cleopatra",
+        "visitante": "Wadi Degla FC",
+        "hora": "12:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "real-betis-vs-zamora",
+        "local": "Real Betis",
+        "visitante": "Zamora",
+        "hora": "12:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "ce-europa-vs-malaga",
+        "local": "CE Europa",
+        "visitante": "Malaga",
+        "hora": "12:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "aso-chlef-vs-usm-alger",
+        "local": "ASO Chlef",
+        "visitante": "USM Alger",
+        "hora": "13:00",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "notts-co-vs-peterborough",
+        "local": "Notts Co.",
+        "visitante": "Peterborough",
         "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "aveley-vs-enfield-town",
-        "local": "Aveley",
-        "visitante": "Enfield Town",
+        "clave": "barnsley-vs-milton-keynes-dons",
+        "local": "Barnsley",
+        "visitante": "Milton Keynes Dons",
         "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "montpellier-2-vs-sochaux",
-        "local": "Montpellier",
-        "visitante": "Sochaux",
+        "clave": "doncaster-vs-oxford",
+        "local": "Doncaster",
+        "visitante": "Oxford",
         "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "latina-vs-livorno",
-        "local": "Latina",
-        "visitante": "Livorno",
+        "clave": "colchester-vs-port-vale",
+        "local": "Colchester",
+        "visitante": "Port Vale",
         "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "hull-vs-tottenham",
-        "local": "Hull",
-        "visitante": "Tottenham",
-        "hora": "14:00",
+        "clave": "billericay-vs-weston-super-mare",
+        "local": "Billericay",
+        "visitante": "Weston Super Mare",
+        "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "celta-vigo-vs-espanyol",
-        "local": "Celta Vigo",
-        "visitante": "Espanyol",
-        "hora": "14:00",
+        "clave": "dover-vs-torquay",
+        "local": "Dover",
+        "visitante": "Torquay",
+        "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "benfica-vs-braga",
-        "local": "Benfica",
-        "visitante": "Braga",
-        "hora": "14:15",
+        "clave": "kettering-town-fc-vs-real-bedford",
+        "local": "Kettering Town FC",
+        "visitante": "Real Bedford",
+        "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "chaves-vs-fc-porto-b",
-        "local": "Chaves",
-        "visitante": "FC Porto B",
-        "hora": "14:45",
+        "clave": "halesowen-vs-peterborough-sports",
+        "local": "Halesowen Town FC",
+        "visitante": "Peterborough Sports",
+        "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "everton-cd-vs-universidad-catolica",
-        "local": "Everton CD",
-        "visitante": "Universidad Catolica",
-        "hora": "17:00",
+        "clave": "chichester-city-fc-vs-gloucester-city",
+        "local": "Chichester City FC",
+        "visitante": "Gloucester City",
+        "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "cf-america-vs-pumas-unam",
-        "local": "CF America",
-        "visitante": "Pumas UNAM",
-        "hora": "19:00",
+        "clave": "alvechurch-vs-leighton-town",
+        "local": "Alvechurch",
+        "visitante": "Leighton Town",
+        "hora": "13:45",
+        "motivo": "ya-empezado-o-inminente (margen 30min)"
+      },
+      {
+        "clave": "hanwell-town-vs-uxbridge",
+        "local": "Hanwell Town",
+        "visitante": "Uxbridge",
+        "hora": "13:45",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       }
     ],
     "incidentes": []
   },
   "partidos": [
-    {
-      "clave": "adelaide-united-2-vs-brisbane-roar-fc",
-      "url": "/football/match/adelaide-united-2-vs-brisbane-roar-fc-2/",
-      "liga": "Australia: A-League Men Australia",
-      "ligaUrl": "/football/australia-a-league-men/",
-      "local": "Adelaide United",
-      "visitante": "Brisbane Roar FC",
-      "fecha": "2026-12-15",
-      "hora": "02:30",
-      "kickoffIsoUtc": "2026-12-15T01:30:00.000Z",
-      "kickoffMs": 1797298200000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.14,
-          "probCasaOverPct": 81,
-          "cuotaUnder": 5.02,
-          "probCasaUnderPct": 19,
-          "tip": "O1.5",
-          "tipCuota": 1.14,
-          "tipProbPct": 81
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.54,
-          "probCasaOverPct": 61,
-          "cuotaUnder": 2.42,
-          "probCasaUnderPct": 39,
-          "tip": "O2.5",
-          "tipCuota": 1.54,
-          "tipProbPct": 61
-        }
-      }
-    },
-    {
-      "clave": "chanmari-fc-vs-gokulam-fc",
-      "url": "/football/match/chanmari-fc-vs-gokulam-fc/",
-      "liga": "India: I-League India",
-      "ligaUrl": null,
-      "local": "Chanmari FC",
-      "visitante": "Gokulam FC",
-      "fecha": "2026-12-15",
-      "hora": "04:30",
-      "kickoffIsoUtc": "2026-12-15T03:30:00.000Z",
-      "kickoffMs": 1797305400000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.15,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.25,
-          "probCasaUnderPct": 21,
-          "tip": "O1.5",
-          "tipCuota": 1.15,
-          "tipProbPct": 79
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.61,
-          "probCasaOverPct": 57,
-          "cuotaUnder": 2.13,
-          "probCasaUnderPct": 43,
-          "tip": "O2.5",
-          "tipCuota": 1.61,
-          "tipProbPct": 57
-        }
-      }
-    },
-    {
-      "clave": "cagliari-u20-vs-genoa-u20",
-      "url": "/football/match/cagliari-u20-vs-genoa-u20/",
-      "liga": "Italy: Coppa Italia Primavera",
-      "ligaUrl": null,
-      "local": "Cagliari U20",
-      "visitante": "Genoa U20",
-      "fecha": "2026-12-15",
-      "hora": "05:00",
-      "kickoffIsoUtc": "2026-12-15T04:00:00.000Z",
-      "kickoffMs": 1797307200000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.13,
-          "probCasaOverPct": 80,
-          "cuotaUnder": 4.6,
-          "probCasaUnderPct": 20,
-          "tip": "O1.5",
-          "tipCuota": 1.13,
-          "tipProbPct": 80
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.51,
-          "probCasaOverPct": 60,
-          "cuotaUnder": 2.26,
-          "probCasaUnderPct": 40,
-          "tip": "O2.5",
-          "tipCuota": 1.51,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "kcb-vs-kenya-police",
-      "url": "/football/match/kcb-vs-kenya-police/",
-      "liga": "Kenya: Premier League Kenya",
-      "ligaUrl": "/football/kenya-premier-league/",
-      "local": "KCB",
-      "visitante": "Kenya Police",
-      "fecha": "2026-12-15",
-      "hora": "06:00",
-      "kickoffIsoUtc": "2026-12-15T05:00:00.000Z",
-      "kickoffMs": 1797310800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.55,
-          "probCasaOverPct": 59,
-          "cuotaUnder": 2.24,
-          "probCasaUnderPct": 41,
-          "tip": "O1.5",
-          "tipCuota": 1.55,
-          "tipProbPct": 59
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.7,
-          "probCasaOverPct": 34,
-          "cuotaUnder": 1.36,
-          "probCasaUnderPct": 66,
-          "tip": "U2.5",
-          "tipCuota": 1.36,
-          "tipProbPct": 67
-        }
-      }
-    },
-    {
-      "clave": "kitara-fc-vs-nec-fc",
-      "url": "/football/match/kitara-fc-vs-nec-fc/",
-      "liga": "Uganda: Premier League Uganda",
-      "ligaUrl": null,
-      "local": "Kitara FC",
-      "visitante": "NEC FC",
-      "fecha": "2026-12-15",
-      "hora": "07:00",
-      "kickoffIsoUtc": "2026-12-15T06:00:00.000Z",
-      "kickoffMs": 1797314400000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.44,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.52,
-          "probCasaUnderPct": 36,
-          "tip": "O1.5",
-          "tipCuota": 1.44,
-          "tipProbPct": 64
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.33,
-          "probCasaOverPct": 39,
-          "cuotaUnder": 1.48,
-          "probCasaUnderPct": 61,
-          "tip": "U2.5",
-          "tipCuota": 1.48,
-          "tipProbPct": 61
-        }
-      }
-    },
-    {
-      "clave": "kigezi-home-boyz-vs-updf-fc",
-      "url": "/football/match/kigezi-home-boyz-vs-updf-fc/",
-      "liga": "Uganda: Premier League Uganda",
-      "ligaUrl": null,
-      "local": "Kigezi Home Boyz",
-      "visitante": "UPDF FC",
-      "fecha": "2026-12-15",
-      "hora": "07:00",
-      "kickoffIsoUtc": "2026-12-15T06:00:00.000Z",
-      "kickoffMs": 1797314400000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.25,
-          "probCasaOverPct": 42,
-          "cuotaUnder": 1.61,
-          "probCasaUnderPct": 58,
-          "tip": "U2.5",
-          "tipCuota": 1.61,
-          "tipProbPct": 58
-        }
-      }
-    },
-    {
-      "clave": "free-state-stars-vs-magesi-fc",
-      "url": "/football/match/free-state-stars-vs-magesi-fc/",
-      "liga": "South Africa: National First Division South Africa",
-      "ligaUrl": null,
-      "local": "Real Native FC",
-      "visitante": "Magesi FC",
-      "fecha": "2026-12-15",
-      "hora": "07:30",
-      "kickoffIsoUtc": "2026-12-15T06:30:00.000Z",
-      "kickoffMs": 1797316200000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.42,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.49,
-          "probCasaUnderPct": 36,
-          "tip": "O1.5",
-          "tipCuota": 1.42,
-          "tipProbPct": 64
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.41,
-          "probCasaOverPct": 38,
-          "cuotaUnder": 1.48,
-          "probCasaUnderPct": 62,
-          "tip": "U2.5",
-          "tipCuota": 1.48,
-          "tipProbPct": 62
-        }
-      }
-    },
-    {
-      "clave": "al-hazem-vs-al-qadasiya",
-      "url": "/football/match/al-hazem-vs-al-qadasiya/",
-      "liga": "Saudi Arabia: Pro League Saudi Arabia",
-      "ligaUrl": "/football/saudi-arabia-1-division/",
-      "local": "Al Hazem",
-      "visitante": "Al Qadsiah",
-      "fecha": "2026-12-15",
-      "hora": "08:50",
-      "kickoffIsoUtc": "2026-12-15T07:50:00.000Z",
-      "kickoffMs": 1797321000000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.07,
-          "probCasaOverPct": 84,
-          "cuotaUnder": 5.67,
-          "probCasaUnderPct": 16,
-          "tip": "O1.5",
-          "tipCuota": 1.07,
-          "tipProbPct": 84
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.37,
-          "probCasaOverPct": 67,
-          "cuotaUnder": 2.72,
-          "probCasaUnderPct": 33,
-          "tip": "O2.5",
-          "tipCuota": 1.37,
-          "tipProbPct": 67
-        }
-      }
-    },
-    {
-      "clave": "abo-qir-semad-vs-el-gounah",
-      "url": "/football/match/abo-qir-semad-vs-el-gounah/",
-      "liga": "Egypt: Premier League Egypt",
-      "ligaUrl": "/football/egypt-premier-league/",
-      "local": "Abo Qir Semad",
-      "visitante": "El Gouna FC",
-      "fecha": "2026-12-15",
-      "hora": "09:00",
-      "kickoffIsoUtc": "2026-12-15T08:00:00.000Z",
-      "kickoffMs": 1797321600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.46,
-          "probCasaOverPct": 63,
-          "cuotaUnder": 2.46,
-          "probCasaUnderPct": 37,
-          "tip": "O1.5",
-          "tipCuota": 1.46,
-          "tipProbPct": 63
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.43,
-          "probCasaOverPct": 37,
-          "cuotaUnder": 1.44,
-          "probCasaUnderPct": 63,
-          "tip": "U2.5",
-          "tipCuota": 1.44,
-          "tipProbPct": 63
-        }
-      }
-    },
-    {
-      "clave": "levski-sofia-vs-ludogorets-razgrad",
-      "url": "/football/match/levski-sofia-vs-ludogorets-razgrad/",
-      "liga": "Bulgaria: Bulgarian Cup",
-      "ligaUrl": null,
-      "local": "Levski Sofia",
-      "visitante": "Ludogorets Razgrad",
-      "fecha": "2026-12-15",
-      "hora": "10:00",
-      "kickoffIsoUtc": "2026-12-15T09:00:00.000Z",
-      "kickoffMs": 1797325200000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.41,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.52,
-          "probCasaUnderPct": 36,
-          "tip": "O1.5",
-          "tipCuota": 1.41,
-          "tipProbPct": 64
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.31,
-          "probCasaOverPct": 40,
-          "cuotaUnder": 1.52,
-          "probCasaUnderPct": 60,
-          "tip": "U2.5",
-          "tipCuota": 1.52,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "express-fc-vs-ura-fc",
-      "url": "/football/match/express-fc-vs-ura-fc/",
-      "liga": "Uganda: Premier League Uganda",
-      "ligaUrl": null,
-      "local": "Express FC",
-      "visitante": "URA FC",
-      "fecha": "2026-12-15",
-      "hora": "10:00",
-      "kickoffIsoUtc": "2026-12-15T09:00:00.000Z",
-      "kickoffMs": 1797325200000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.36,
-          "probCasaOverPct": 68,
-          "cuotaUnder": 2.88,
-          "probCasaUnderPct": 32,
-          "tip": "O1.5",
-          "tipCuota": 1.36,
-          "tipProbPct": 68
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.2,
-          "probCasaOverPct": 42,
-          "cuotaUnder": 1.62,
-          "probCasaUnderPct": 58,
-          "tip": "U2.5",
-          "tipCuota": 1.62,
-          "tipProbPct": 58
-        }
-      }
-    },
-    {
-      "clave": "omonia-aradippou-vs-omonia-nicosia",
-      "url": "/football/match/omonia-aradippou-vs-omonia-nicosia/",
-      "liga": "Cyprus: 1. Division Cyprus",
-      "ligaUrl": null,
-      "local": "Omonia Aradippou",
-      "visitante": "Omonia Nicosia",
-      "fecha": "2026-12-15",
-      "hora": "11:00",
-      "kickoffIsoUtc": "2026-12-15T10:00:00.000Z",
-      "kickoffMs": 1797328800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.14,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.4,
-          "probCasaUnderPct": 21,
-          "tip": "O1.5",
-          "tipCuota": 1.14,
-          "tipProbPct": 79
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.56,
-          "probCasaOverPct": 58,
-          "cuotaUnder": 2.15,
-          "probCasaUnderPct": 42,
-          "tip": "O2.5",
-          "tipCuota": 1.56,
-          "tipProbPct": 58
-        }
-      }
-    },
-    {
-      "clave": "concordia-chiajna-vs-steaua-bucuresti",
-      "url": "/football/match/concordia-chiajna-vs-steaua-bucuresti/",
-      "liga": "Romania: Liga 2 Romania",
-      "ligaUrl": null,
-      "local": "Concordia Chiajna",
-      "visitante": "Steaua Bucuresti",
-      "fecha": "2026-12-15",
-      "hora": "11:00",
-      "kickoffIsoUtc": "2026-12-15T10:00:00.000Z",
-      "kickoffMs": 1797328800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.13,
-          "probCasaOverPct": 80,
-          "cuotaUnder": 4.5,
-          "probCasaUnderPct": 20,
-          "tip": "O1.5",
-          "tipCuota": 1.13,
-          "tipProbPct": 80
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.53,
-          "probCasaOverPct": 60,
-          "cuotaUnder": 2.29,
-          "probCasaUnderPct": 40,
-          "tip": "O2.5",
-          "tipCuota": 1.53,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "al-ahli-jeddah-vs-al-ettifaq",
-      "url": "/football/match/al-ahli-jeddah-vs-al-ettifaq/",
-      "liga": "Saudi Arabia: Pro League Saudi Arabia",
-      "ligaUrl": "/football/saudi-arabia-1-division/",
-      "local": "Al Ahli",
-      "visitante": "Al-Ettifaq",
-      "fecha": "2026-12-15",
-      "hora": "11:30",
-      "kickoffIsoUtc": "2026-12-15T10:30:00.000Z",
-      "kickoffMs": 1797330600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 180,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.07,
-          "probCasaOverPct": 84,
-          "cuotaUnder": 5.61,
-          "probCasaUnderPct": 16,
-          "tip": "O1.5",
-          "tipCuota": 1.07,
-          "tipProbPct": 84
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.36,
-          "probCasaOverPct": 67,
-          "cuotaUnder": 2.76,
-          "probCasaUnderPct": 33,
-          "tip": "O2.5",
-          "tipCuota": 1.36,
-          "tipProbPct": 67
-        }
-      }
-    },
-    {
-      "clave": "kaizer-chiefs-vs-ts-galaxy",
-      "url": "/football/match/kaizer-chiefs-vs-ts-galaxy/",
-      "liga": "South Africa: Betway Premiership (PSL)",
-      "ligaUrl": "/football/south-africa-premier-soccer-league/",
-      "local": "Kaizer Chiefs",
-      "visitante": "TS Galaxy",
-      "fecha": "2026-12-15",
-      "hora": "11:30",
-      "kickoffIsoUtc": "2026-12-15T10:30:00.000Z",
-      "kickoffMs": 1797330600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.37,
-          "probCasaOverPct": 66,
-          "cuotaUnder": 2.66,
-          "probCasaUnderPct": 34,
-          "tip": "O1.5",
-          "tipCuota": 1.37,
-          "tipProbPct": 66
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.22,
-          "probCasaOverPct": 41,
-          "cuotaUnder": 1.56,
-          "probCasaUnderPct": 59,
-          "tip": "U2.5",
-          "tipCuota": 1.56,
-          "tipProbPct": 59
-        }
-      }
-    },
-    {
-      "clave": "maritzburg-united-vs-marumo-gallants",
-      "url": "/football/match/maritzburg-united-vs-marumo-gallants/",
-      "liga": "South Africa: Betway Premiership (PSL)",
-      "ligaUrl": "/football/south-africa-premier-soccer-league/",
-      "local": "Durban City",
-      "visitante": "Marumo Gallants",
-      "fecha": "2026-12-15",
-      "hora": "11:30",
-      "kickoffIsoUtc": "2026-12-15T10:30:00.000Z",
-      "kickoffMs": 1797330600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.5,
-          "probCasaOverPct": 61,
-          "cuotaUnder": 2.36,
-          "probCasaUnderPct": 39,
-          "tip": "O1.5",
-          "tipCuota": 1.5,
-          "tipProbPct": 61
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.49,
-          "probCasaOverPct": 36,
-          "cuotaUnder": 1.42,
-          "probCasaUnderPct": 64,
-          "tip": "U2.5",
-          "tipCuota": 1.42,
-          "tipProbPct": 64
-        }
-      }
-    },
-    {
-      "clave": "milford-fc-vs-stellenbosch",
-      "url": "/football/match/milford-fc-vs-stellenbosch/",
-      "liga": "South Africa: Betway Premiership (PSL)",
-      "ligaUrl": "/football/south-africa-premier-soccer-league/",
-      "local": "Milford FC",
-      "visitante": "Stellenbosch",
-      "fecha": "2026-12-15",
-      "hora": "11:30",
-      "kickoffIsoUtc": "2026-12-15T10:30:00.000Z",
-      "kickoffMs": 1797330600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.55,
-          "probCasaOverPct": 58,
-          "cuotaUnder": 2.17,
-          "probCasaUnderPct": 42,
-          "tip": "O1.5",
-          "tipCuota": 1.55,
-          "tipProbPct": 58
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.77,
-          "probCasaOverPct": 33,
-          "cuotaUnder": 1.37,
-          "probCasaUnderPct": 67,
-          "tip": "U2.5",
-          "tipCuota": 1.37,
-          "tipProbPct": 67
-        }
-      }
-    },
-    {
-      "clave": "kruger-united-vs-supersport-united",
-      "url": "/football/match/kruger-united-vs-supersport-united/",
-      "liga": "South Africa: Betway Premiership (PSL)",
-      "ligaUrl": "/football/south-africa-premier-soccer-league/",
-      "local": "Kruger United",
-      "visitante": "Siwelele",
-      "fecha": "2026-12-15",
-      "hora": "11:30",
-      "kickoffIsoUtc": "2026-12-15T10:30:00.000Z",
-      "kickoffMs": 1797330600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.4,
-          "probCasaOverPct": 65,
-          "cuotaUnder": 2.65,
-          "probCasaUnderPct": 35,
-          "tip": "O1.5",
-          "tipCuota": 1.4,
-          "tipProbPct": 65
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.21,
-          "probCasaOverPct": 41,
-          "cuotaUnder": 1.53,
-          "probCasaUnderPct": 59,
-          "tip": "U2.5",
-          "tipCuota": 1.53,
-          "tipProbPct": 59
-        }
-      }
-    },
-    {
-      "clave": "amazulu-fc-vs-chippa-united",
-      "url": "/football/match/amazulu-fc-vs-chippa-united/",
-      "liga": "South Africa: Betway Premiership (PSL)",
-      "ligaUrl": "/football/south-africa-premier-soccer-league/",
-      "local": "AmaZulu FC",
-      "visitante": "Chippa United",
-      "fecha": "2026-12-15",
-      "hora": "11:30",
-      "kickoffIsoUtc": "2026-12-15T10:30:00.000Z",
-      "kickoffMs": 1797330600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.42,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.49,
-          "probCasaUnderPct": 36,
-          "tip": "O1.5",
-          "tipCuota": 1.42,
-          "tipProbPct": 64
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.41,
-          "probCasaOverPct": 38,
-          "cuotaUnder": 1.48,
-          "probCasaUnderPct": 62,
-          "tip": "U2.5",
-          "tipCuota": 1.48,
-          "tipProbPct": 62
-        }
-      }
-    },
-    {
-      "clave": "ceramica-cleopatra-vs-wadi-degla-fc",
-      "url": "/football/match/ceramica-cleopatra-vs-wadi-degla-fc/",
-      "liga": "Egypt: Premier League Egypt",
-      "ligaUrl": "/football/egypt-premier-league/",
-      "local": "Ceramica Cleopatra",
-      "visitante": "Wadi Degla FC",
-      "fecha": "2026-12-15",
-      "hora": "12:00",
-      "kickoffIsoUtc": "2026-12-15T11:00:00.000Z",
-      "kickoffMs": 1797332400000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.35,
-          "probCasaOverPct": 67,
-          "cuotaUnder": 2.74,
-          "probCasaUnderPct": 33,
-          "tip": "O1.5",
-          "tipCuota": 1.35,
-          "tipProbPct": 67
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.12,
-          "probCasaOverPct": 43,
-          "cuotaUnder": 1.62,
-          "probCasaUnderPct": 57,
-          "tip": "U2.5",
-          "tipCuota": 1.62,
-          "tipProbPct": 57
-        }
-      }
-    },
-    {
-      "clave": "real-betis-vs-zamora",
-      "url": "/football/match/real-betis-vs-zamora/",
-      "liga": "Spain: Copa del Rey Spain",
-      "ligaUrl": null,
-      "local": "Real Betis",
-      "visitante": "Zamora",
-      "fecha": "2026-12-15",
-      "hora": "12:00",
-      "kickoffIsoUtc": "2026-12-15T11:00:00.000Z",
-      "kickoffMs": 1797332400000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.15,
-          "probCasaOverPct": 80,
-          "cuotaUnder": 4.55,
-          "probCasaUnderPct": 20,
-          "tip": "O1.5",
-          "tipCuota": 1.15,
-          "tipProbPct": 80
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.62,
-          "probCasaOverPct": 59,
-          "cuotaUnder": 2.31,
-          "probCasaUnderPct": 41,
-          "tip": "O2.5",
-          "tipCuota": 1.62,
-          "tipProbPct": 59
-        }
-      }
-    },
-    {
-      "clave": "ce-europa-vs-malaga",
-      "url": "/football/match/ce-europa-vs-malaga/",
-      "liga": "Spain: Copa del Rey Spain",
-      "ligaUrl": null,
-      "local": "CE Europa",
-      "visitante": "Malaga",
-      "fecha": "2026-12-15",
-      "hora": "12:00",
-      "kickoffIsoUtc": "2026-12-15T11:00:00.000Z",
-      "kickoffMs": 1797332400000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.2,
-          "probCasaOverPct": 77,
-          "cuotaUnder": 3.94,
-          "probCasaUnderPct": 23,
-          "tip": "O1.5",
-          "tipCuota": 1.2,
-          "tipProbPct": 77
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.75,
-          "probCasaOverPct": 54,
-          "cuotaUnder": 2.09,
-          "probCasaUnderPct": 46,
-          "tip": "O2.5",
-          "tipCuota": 1.75,
-          "tipProbPct": 54
-        }
-      }
-    },
-    {
-      "clave": "aso-chlef-vs-usm-alger",
-      "url": "/football/match/aso-chlef-vs-usm-alger/",
-      "liga": "Algeria: Ligue 1 Algeria",
-      "ligaUrl": "/football/algeria-ligue-1/",
-      "local": "ASO Chlef",
-      "visitante": "USM Alger",
-      "fecha": "2026-12-15",
-      "hora": "13:00",
-      "kickoffIsoUtc": "2026-12-15T12:00:00.000Z",
-      "kickoffMs": 1797336000000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.39,
-          "probCasaOverPct": 65,
-          "cuotaUnder": 2.59,
-          "probCasaUnderPct": 35,
-          "tip": "O1.5",
-          "tipCuota": 1.39,
-          "tipProbPct": 65
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.29,
-          "probCasaOverPct": 40,
-          "cuotaUnder": 1.53,
-          "probCasaUnderPct": 60,
-          "tip": "U2.5",
-          "tipCuota": 1.53,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "notts-co-vs-peterborough",
-      "url": "/football/match/notts-co-vs-peterborough/",
-      "liga": "England: League One England",
-      "ligaUrl": "/football/england-league-one/",
-      "local": "Notts Co.",
-      "visitante": "Peterborough",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.21,
-          "probCasaOverPct": 75,
-          "cuotaUnder": 3.58,
-          "probCasaUnderPct": 25,
-          "tip": "O1.5",
-          "tipCuota": 1.21,
-          "tipProbPct": 75
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.8,
-          "probCasaOverPct": 52,
-          "cuotaUnder": 1.94,
-          "probCasaUnderPct": 48,
-          "tip": "O2.5",
-          "tipCuota": 1.8,
-          "tipProbPct": 52
-        }
-      }
-    },
-    {
-      "clave": "barnsley-vs-milton-keynes-dons",
-      "url": "/football/match/barnsley-vs-milton-keynes-dons/",
-      "liga": "England: League One England",
-      "ligaUrl": "/football/england-league-one/",
-      "local": "Barnsley",
-      "visitante": "Milton Keynes Dons",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.09,
-          "probCasaOverPct": 83,
-          "cuotaUnder": 5.35,
-          "probCasaUnderPct": 17,
-          "tip": "O1.5",
-          "tipCuota": 1.09,
-          "tipProbPct": 83
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.42,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.49,
-          "probCasaUnderPct": 36,
-          "tip": "O2.5",
-          "tipCuota": 1.42,
-          "tipProbPct": 64
-        }
-      }
-    },
-    {
-      "clave": "doncaster-vs-oxford",
-      "url": "/football/match/doncaster-vs-oxford/",
-      "liga": "England: League One England",
-      "ligaUrl": "/football/england-league-one/",
-      "local": "Doncaster",
-      "visitante": "Oxford",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.15,
-          "probCasaOverPct": 78,
-          "cuotaUnder": 4.2,
-          "probCasaUnderPct": 22,
-          "tip": "O1.5",
-          "tipCuota": 1.15,
-          "tipProbPct": 78
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.56,
-          "probCasaOverPct": 58,
-          "cuotaUnder": 2.15,
-          "probCasaUnderPct": 42,
-          "tip": "O2.5",
-          "tipCuota": 1.56,
-          "tipProbPct": 58
-        }
-      }
-    },
-    {
-      "clave": "colchester-vs-port-vale",
-      "url": "/football/match/colchester-vs-port-vale/",
-      "liga": "England: League Two England",
-      "ligaUrl": "/football/england-league-two/",
-      "local": "Colchester",
-      "visitante": "Port Vale",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.27,
-          "probCasaOverPct": 71,
-          "cuotaUnder": 3.14,
-          "probCasaUnderPct": 29,
-          "tip": "O1.5",
-          "tipCuota": 1.27,
-          "tipProbPct": 71
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.98,
-          "probCasaOverPct": 47,
-          "cuotaUnder": 1.76,
-          "probCasaUnderPct": 53,
-          "tip": "U2.5",
-          "tipCuota": 1.76,
-          "tipProbPct": 53
-        }
-      }
-    },
-    {
-      "clave": "barrow-vs-forest-green",
-      "url": "/football/match/barrow-vs-forest-green/",
-      "liga": "England: National League England",
-      "ligaUrl": "/football/england-national-league/",
-      "local": "Barrow",
-      "visitante": "Forest Green",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.17,
-          "probCasaOverPct": 77,
-          "cuotaUnder": 4,
-          "probCasaUnderPct": 23,
-          "tip": "O1.5",
-          "tipCuota": 1.17,
-          "tipProbPct": 77
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.62,
-          "probCasaOverPct": 57,
-          "cuotaUnder": 2.11,
-          "probCasaUnderPct": 43,
-          "tip": "O2.5",
-          "tipCuota": 1.62,
-          "tipProbPct": 57
-        }
-      }
-    },
-    {
-      "clave": "billericay-vs-weston-super-mare",
-      "url": "/football/match/billericay-vs-weston-super-mare/",
-      "liga": "England: National League North/South England",
-      "ligaUrl": null,
-      "local": "Billericay",
-      "visitante": "Weston Super Mare",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.15,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.3,
-          "probCasaUnderPct": 21,
-          "tip": "O1.5",
-          "tipCuota": 1.15,
-          "tipProbPct": 79
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.6,
-          "probCasaOverPct": 57,
-          "cuotaUnder": 2.15,
-          "probCasaUnderPct": 43,
-          "tip": "O2.5",
-          "tipCuota": 1.6,
-          "tipProbPct": 57
-        }
-      }
-    },
-    {
-      "clave": "dover-vs-torquay",
-      "url": "/football/match/dover-vs-torquay/",
-      "liga": "England: National League North/South England",
-      "ligaUrl": null,
-      "local": "Dover",
-      "visitante": "Torquay",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.14,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.4,
-          "probCasaUnderPct": 21,
-          "tip": "O1.5",
-          "tipCuota": 1.14,
-          "tipProbPct": 79
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.56,
-          "probCasaOverPct": 59,
-          "cuotaUnder": 2.22,
-          "probCasaUnderPct": 41,
-          "tip": "O2.5",
-          "tipCuota": 1.56,
-          "tipProbPct": 59
-        }
-      }
-    },
-    {
-      "clave": "dorking-wanderers-vs-salisbury",
-      "url": "/football/match/dorking-wanderers-vs-salisbury/",
-      "liga": "England: National League North/South England",
-      "ligaUrl": null,
-      "local": "Dorking Wanderers",
-      "visitante": "Salisbury",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.08,
-          "probCasaOverPct": 84,
-          "cuotaUnder": 5.5,
-          "probCasaUnderPct": 16,
-          "tip": "O1.5",
-          "tipCuota": 1.08,
-          "tipProbPct": 84
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.39,
-          "probCasaOverPct": 65,
-          "cuotaUnder": 2.59,
-          "probCasaUnderPct": 35,
-          "tip": "O2.5",
-          "tipCuota": 1.39,
-          "tipProbPct": 65
-        }
-      }
-    },
-    {
-      "clave": "kettering-town-fc-vs-real-bedford",
-      "url": "/football/match/kettering-town-fc-vs-real-bedford/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Kettering Town FC",
-      "visitante": "Real Bedford",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.09,
-          "probCasaOverPct": 83,
-          "cuotaUnder": 5.3,
-          "probCasaUnderPct": 17,
-          "tip": "O1.5",
-          "tipCuota": 1.09,
-          "tipProbPct": 83
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.41,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.52,
-          "probCasaUnderPct": 36,
-          "tip": "O2.5",
-          "tipCuota": 1.41,
-          "tipProbPct": 64
-        }
-      }
-    },
-    {
-      "clave": "halesowen-vs-peterborough-sports",
-      "url": "/football/match/halesowen-vs-peterborough-sports/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Halesowen Town FC",
-      "visitante": "Peterborough Sports",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 180,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.11,
-          "probCasaOverPct": 82,
-          "cuotaUnder": 4.95,
-          "probCasaUnderPct": 18,
-          "tip": "O1.5",
-          "tipCuota": 1.11,
-          "tipProbPct": 82
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.44,
-          "probCasaOverPct": 63,
-          "cuotaUnder": 2.43,
-          "probCasaUnderPct": 37,
-          "tip": "O2.5",
-          "tipCuota": 1.44,
-          "tipProbPct": 63
-        }
-      }
-    },
-    {
-      "clave": "chichester-city-fc-vs-gloucester-city",
-      "url": "/football/match/chichester-city-fc-vs-gloucester-city/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Chichester City FC",
-      "visitante": "Gloucester City",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.12,
-          "probCasaOverPct": 81,
-          "cuotaUnder": 4.65,
-          "probCasaUnderPct": 19,
-          "tip": "O1.5",
-          "tipCuota": 1.12,
-          "tipProbPct": 81
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.53,
-          "probCasaOverPct": 60,
-          "cuotaUnder": 2.28,
-          "probCasaUnderPct": 40,
-          "tip": "O2.5",
-          "tipCuota": 1.53,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "alvechurch-vs-leighton-town",
-      "url": "/football/match/alvechurch-vs-leighton-town/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Alvechurch",
-      "visitante": "Leighton Town",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.12,
-          "probCasaOverPct": 81,
-          "cuotaUnder": 4.7,
-          "probCasaUnderPct": 19,
-          "tip": "O1.5",
-          "tipCuota": 1.12,
-          "tipProbPct": 81
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.53,
-          "probCasaOverPct": 60,
-          "cuotaUnder": 2.29,
-          "probCasaUnderPct": 40,
-          "tip": "O2.5",
-          "tipCuota": 1.53,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "hanwell-town-vs-uxbridge",
-      "url": "/football/match/hanwell-town-vs-uxbridge/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Hanwell Town",
-      "visitante": "Uxbridge",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.15,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.3,
-          "probCasaUnderPct": 21,
-          "tip": "O1.5",
-          "tipCuota": 1.15,
-          "tipProbPct": 79
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.61,
-          "probCasaOverPct": 57,
-          "cuotaUnder": 2.13,
-          "probCasaUnderPct": 43,
-          "tip": "O2.5",
-          "tipCuota": 1.61,
-          "tipProbPct": 57
-        }
-      }
-    },
-    {
-      "clave": "anstey-nomads-vs-stourbridge",
-      "url": "/football/match/anstey-nomads-vs-stourbridge/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Anstey Nomads",
-      "visitante": "Stourbridge",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.15,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.3,
-          "probCasaUnderPct": 21,
-          "tip": "O1.5",
-          "tipCuota": 1.15,
-          "tipProbPct": 79
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.57,
-          "probCasaOverPct": 58,
-          "cuotaUnder": 2.2,
-          "probCasaUnderPct": 42,
-          "tip": "O2.5",
-          "tipCuota": 1.57,
-          "tipProbPct": 58
-        }
-      }
-    },
-    {
-      "clave": "alfreton-vs-gainsborough",
-      "url": "/football/match/alfreton-vs-gainsborough/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Alfreton",
-      "visitante": "Gainsborough",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.14,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.4,
-          "probCasaUnderPct": 21,
-          "tip": "O1.5",
-          "tipCuota": 1.14,
-          "tipProbPct": 79
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.54,
-          "probCasaOverPct": 60,
-          "cuotaUnder": 2.27,
-          "probCasaUnderPct": 40,
-          "tip": "O2.5",
-          "tipCuota": 1.54,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "ashton-united-vs-bury",
-      "url": "/football/match/ashton-united-vs-bury/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Ashton United",
-      "visitante": "Bury",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.1,
-          "probCasaOverPct": 82,
-          "cuotaUnder": 5.15,
-          "probCasaUnderPct": 18,
-          "tip": "O1.5",
-          "tipCuota": 1.1,
-          "tipProbPct": 82
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.41,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.52,
-          "probCasaUnderPct": 36,
-          "tip": "O2.5",
-          "tipCuota": 1.41,
-          "tipProbPct": 64
-        }
-      }
-    },
-    {
-      "clave": "cray-wanderers-vs-leatherhead",
-      "url": "/football/match/cray-wanderers-vs-leatherhead/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Cray Wanderers",
-      "visitante": "Leatherhead",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.12,
-          "probCasaOverPct": 81,
-          "cuotaUnder": 4.8,
-          "probCasaUnderPct": 19,
-          "tip": "O1.5",
-          "tipCuota": 1.12,
-          "tipProbPct": 81
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.49,
-          "probCasaOverPct": 61,
-          "cuotaUnder": 2.3,
-          "probCasaUnderPct": 39,
-          "tip": "O2.5",
-          "tipCuota": 1.49,
-          "tipProbPct": 61
-        }
-      }
-    },
-    {
-      "clave": "bamber-bridge-vs-guiseley",
-      "url": "/football/match/bamber-bridge-vs-guiseley/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Bamber Bridge",
-      "visitante": "Guiseley",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.06,
-          "probCasaOverPct": 85,
-          "cuotaUnder": 6.15,
-          "probCasaUnderPct": 15,
-          "tip": "O1.5",
-          "tipCuota": 1.06,
-          "tipProbPct": 85
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.32,
-          "probCasaOverPct": 69,
-          "cuotaUnder": 2.88,
-          "probCasaUnderPct": 31,
-          "tip": "O2.5",
-          "tipCuota": 1.32,
-          "tipProbPct": 69
-        }
-      }
-    },
-    {
-      "clave": "brentwood-town-vs-st-albans",
-      "url": "/football/match/brentwood-town-vs-st-albans/",
-      "liga": "England: Northern Premier League England",
-      "ligaUrl": null,
-      "local": "Brentwood Town",
-      "visitante": "St Albans",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.12,
-          "probCasaOverPct": 81,
-          "cuotaUnder": 4.65,
-          "probCasaUnderPct": 19,
-          "tip": "O1.5",
-          "tipCuota": 1.12,
-          "tipProbPct": 81
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.52,
-          "probCasaOverPct": 60,
-          "cuotaUnder": 2.24,
-          "probCasaUnderPct": 40,
-          "tip": "O2.5",
-          "tipCuota": 1.52,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "cliftonville-vs-queen-s-university",
-      "url": "/football/match/cliftonville-vs-queen-s-university/",
-      "liga": "Northern Ireland: League Cup Northern Ireland",
-      "ligaUrl": null,
-      "local": "Cliftonville",
-      "visitante": "Queen's University",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.08,
-          "probCasaOverPct": 84,
-          "cuotaUnder": 5.5,
-          "probCasaUnderPct": 16,
-          "tip": "O1.5",
-          "tipCuota": 1.08,
-          "tipProbPct": 84
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.36,
-          "probCasaOverPct": 66,
-          "cuotaUnder": 2.69,
-          "probCasaUnderPct": 34,
-          "tip": "O2.5",
-          "tipCuota": 1.36,
-          "tipProbPct": 66
-        }
-      }
-    },
-    {
-      "clave": "ballymena-united-vs-linfield",
-      "url": "/football/match/ballymena-united-vs-linfield/",
-      "liga": "Northern Ireland: League Cup Northern Ireland",
-      "ligaUrl": null,
-      "local": "Ballymena United",
-      "visitante": "Linfield",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.18,
-          "probCasaOverPct": 76,
-          "cuotaUnder": 3.84,
-          "probCasaUnderPct": 24,
-          "tip": "O1.5",
-          "tipCuota": 1.18,
-          "tipProbPct": 76
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.66,
-          "probCasaOverPct": 55,
-          "cuotaUnder": 2.05,
-          "probCasaUnderPct": 45,
-          "tip": "O2.5",
-          "tipCuota": 1.66,
-          "tipProbPct": 55
-        }
-      }
-    },
-    {
-      "clave": "dunfermline-vs-greenock-morton",
-      "url": "/football/match/dunfermline-vs-greenock-morton/",
-      "liga": "Scotland: Championship Scotland",
-      "ligaUrl": null,
-      "local": "Dunfermline",
-      "visitante": "Greenock Morton",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.16,
-          "probCasaOverPct": 78,
-          "cuotaUnder": 4.05,
-          "probCasaUnderPct": 22,
-          "tip": "O1.5",
-          "tipCuota": 1.16,
-          "tipProbPct": 78
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.64,
-          "probCasaOverPct": 56,
-          "cuotaUnder": 2.08,
-          "probCasaUnderPct": 44,
-          "tip": "O2.5",
-          "tipCuota": 1.64,
-          "tipProbPct": 56
-        }
-      }
-    },
-    {
-      "clave": "dumbarton-vs-spartans",
-      "url": "/football/match/dumbarton-vs-spartans/",
-      "liga": "Scotland: League Two Scotland",
-      "ligaUrl": null,
-      "local": "Dumbarton",
-      "visitante": "Spartans",
-      "fecha": "2026-12-15",
-      "hora": "13:45",
-      "kickoffIsoUtc": "2026-12-15T12:45:00.000Z",
-      "kickoffMs": 1797338700000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.11,
-          "probCasaOverPct": 82,
-          "cuotaUnder": 4.95,
-          "probCasaUnderPct": 18,
-          "tip": "O1.5",
-          "tipCuota": 1.11,
-          "tipProbPct": 82
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.43,
-          "probCasaOverPct": 63,
-          "cuotaUnder": 2.46,
-          "probCasaUnderPct": 37,
-          "tip": "O2.5",
-          "tipCuota": 1.43,
-          "tipProbPct": 63
-        }
-      }
-    },
-    {
-      "clave": "bologna-vs-palermo-fc",
-      "url": "/football/match/bologna-vs-palermo-fc/",
-      "liga": "Italy: Coppa Italia",
-      "ligaUrl": "/football/italy-coppa-italia/",
-      "local": "Bologna",
-      "visitante": "Palermo",
-      "fecha": "2026-12-15",
-      "hora": "14:00",
-      "kickoffIsoUtc": "2026-12-15T13:00:00.000Z",
-      "kickoffMs": 1797339600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 180,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.22,
-          "probCasaOverPct": 76,
-          "cuotaUnder": 3.76,
-          "probCasaUnderPct": 24,
-          "tip": "O1.5",
-          "tipCuota": 1.22,
-          "tipProbPct": 76
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.81,
-          "probCasaOverPct": 52,
-          "cuotaUnder": 2,
-          "probCasaUnderPct": 48,
-          "tip": "O2.5",
-          "tipCuota": 1.81,
-          "tipProbPct": 52
-        }
-      }
-    },
-    {
-      "clave": "bradford-vs-manchester-city",
-      "url": "/football/match/bradford-vs-manchester-city/",
-      "liga": "England: EFL Cup (Carabao Cup)",
-      "ligaUrl": "/football/england-efl-cup/",
-      "local": "Bradford",
-      "visitante": "Manchester City",
-      "fecha": "2026-12-15",
-      "hora": "14:00",
-      "kickoffIsoUtc": "2026-12-15T13:00:00.000Z",
-      "kickoffMs": 1797339600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.05,
-          "probCasaOverPct": 89,
-          "cuotaUnder": 8.25,
-          "probCasaUnderPct": 11,
-          "tip": "O1.5",
-          "tipCuota": 1.05,
-          "tipProbPct": 89
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.25,
-          "probCasaOverPct": 76,
-          "cuotaUnder": 3.87,
-          "probCasaUnderPct": 24,
-          "tip": "O2.5",
-          "tipCuota": 1.25,
-          "tipProbPct": 76
-        }
-      }
-    },
-    {
-      "clave": "antequera-vs-villarreal",
-      "url": "/football/match/antequera-vs-villarreal-2/",
-      "liga": "Spain: Copa del Rey Spain",
-      "ligaUrl": null,
-      "local": "Antequera",
-      "visitante": "Villarreal",
-      "fecha": "2026-12-15",
-      "hora": "14:00",
-      "kickoffIsoUtc": "2026-12-15T13:00:00.000Z",
-      "kickoffMs": 1797339600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.14,
-          "probCasaOverPct": 80,
-          "cuotaUnder": 4.65,
-          "probCasaUnderPct": 20,
-          "tip": "O1.5",
-          "tipCuota": 1.14,
-          "tipProbPct": 80
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.57,
-          "probCasaOverPct": 61,
-          "cuotaUnder": 2.42,
-          "probCasaUnderPct": 39,
-          "tip": "O2.5",
-          "tipCuota": 1.57,
-          "tipProbPct": 61
-        }
-      }
-    },
-    {
-      "clave": "cartagena-vs-sevilla",
-      "url": "/football/match/cartagena-vs-sevilla-2/",
-      "liga": "Spain: Copa del Rey Spain",
-      "ligaUrl": null,
-      "local": "Cartagena",
-      "visitante": "Sevilla",
-      "fecha": "2026-12-15",
-      "hora": "14:00",
-      "kickoffIsoUtc": "2026-12-15T13:00:00.000Z",
-      "kickoffMs": 1797339600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.13,
-          "probCasaOverPct": 80,
-          "cuotaUnder": 4.55,
-          "probCasaUnderPct": 20,
-          "tip": "O1.5",
-          "tipCuota": 1.13,
-          "tipProbPct": 80
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.54,
-          "probCasaOverPct": 60,
-          "cuotaUnder": 2.27,
-          "probCasaUnderPct": 40,
-          "tip": "O2.5",
-          "tipCuota": 1.54,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "barcelona-2-vs-real-zaragoza",
-      "url": "/football/match/barcelona-2-vs-real-zaragoza/",
-      "liga": "Spain: Copa del Rey Spain",
-      "ligaUrl": null,
-      "local": "Barcelona",
-      "visitante": "Real Zaragoza",
-      "fecha": "2026-12-15",
-      "hora": "14:00",
-      "kickoffIsoUtc": "2026-12-15T13:00:00.000Z",
-      "kickoffMs": 1797339600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.04,
-          "probCasaOverPct": 90,
-          "cuotaUnder": 9.3,
-          "probCasaUnderPct": 10,
-          "tip": "O1.5",
-          "tipCuota": 1.04,
-          "tipProbPct": 90
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.18,
-          "probCasaOverPct": 77,
-          "cuotaUnder": 3.94,
-          "probCasaUnderPct": 23,
-          "tip": "O2.5",
-          "tipCuota": 1.18,
-          "tipProbPct": 77
-        }
-      }
-    },
     {
       "clave": "america-de-cali-vs-once-caldas",
       "url": "/football/match/america-de-cali-vs-once-caldas/",
@@ -2137,7 +212,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-14T19:44:43.972Z",
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -2146,19 +221,2549 @@
           "probCasaOverPct": 65,
           "cuotaUnder": 2.59,
           "probCasaUnderPct": 35,
-          "tip": "O1.5",
-          "tipCuota": 1.39,
-          "tipProbPct": 65
+          "tip": "Over 1.5",
+          "tipCuota": 65,
+          "tipProbPct": 70
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.31,
+          "probCasaOverPct": 40,
+          "cuotaUnder": 1.56,
+          "probCasaUnderPct": 60,
+          "tip": "Under 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 60
+        }
+      }
+    },
+    {
+      "clave": "madura-united-vs-persija-jakarta",
+      "url": "/football/match/madura-united-vs-persija-jakarta/",
+      "liga": "Indonesia: Liga 1 Indonesia",
+      "ligaUrl": null,
+      "local": "Madura United",
+      "visitante": "Persija Jakarta",
+      "fecha": "2026-12-16",
+      "hora": "02:30",
+      "kickoffIsoUtc": "2026-12-16T01:30:00.000Z",
+      "kickoffMs": 1797384600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.12,
+          "probCasaOverPct": 81,
+          "cuotaUnder": 4.7,
+          "probCasaUnderPct": 19,
+          "tip": "Over 1.5",
+          "tipCuota": 81,
+          "tipProbPct": 73
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.51,
+          "probCasaOverPct": 60,
+          "cuotaUnder": 2.26,
+          "probCasaUnderPct": 40,
+          "tip": "Over 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 47
+        }
+      }
+    },
+    {
+      "clave": "como-u20-vs-lecce-u20",
+      "url": "/football/match/como-u20-vs-lecce-u20/",
+      "liga": "Italy: Coppa Italia Primavera",
+      "ligaUrl": null,
+      "local": "Como U20",
+      "visitante": "Lecce U20",
+      "fecha": "2026-12-16",
+      "hora": "04:00",
+      "kickoffIsoUtc": "2026-12-16T03:00:00.000Z",
+      "kickoffMs": 1797390000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.14,
+          "probCasaOverPct": 80,
+          "cuotaUnder": 4.45,
+          "probCasaUnderPct": 20,
+          "tip": "Over 1.5",
+          "tipCuota": 80,
+          "tipProbPct": null
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.57,
+          "probCasaOverPct": 58,
+          "cuotaUnder": 2.2,
+          "probCasaUnderPct": 42,
+          "tip": "Over 2.5",
+          "tipCuota": 58,
+          "tipProbPct": 43
+        }
+      }
+    },
+    {
+      "clave": "kashima-antlers-vs-machida-zelvia",
+      "url": "/football/match/kashima-antlers-vs-machida-zelvia/",
+      "liga": "Japan: J. League Japan",
+      "ligaUrl": "/football/japan-j-league/",
+      "local": "Kashima Antlers",
+      "visitante": "Machida Zelvia",
+      "fecha": "2026-12-16",
+      "hora": "04:00",
+      "kickoffIsoUtc": "2026-12-16T03:00:00.000Z",
+      "kickoffMs": 1797390000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.34,
+          "probCasaOverPct": 70,
+          "cuotaUnder": 3.06,
+          "probCasaUnderPct": 30,
+          "tip": "Over 1.5",
+          "tipCuota": 70,
+          "tipProbPct": 73
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.09,
+          "probCasaOverPct": 46,
+          "cuotaUnder": 1.76,
+          "probCasaUnderPct": 54,
+          "tip": "Under 2.5",
+          "tipCuota": 54,
+          "tipProbPct": 47
+        }
+      }
+    },
+    {
+      "clave": "gamba-osaka-vs-kashiwa-reysol",
+      "url": "/football/match/gamba-osaka-vs-kashiwa-reysol/",
+      "liga": "Japan: J. League Japan",
+      "ligaUrl": "/football/japan-j-league/",
+      "local": "Gamba Osaka",
+      "visitante": "Kashiwa Reysol",
+      "fecha": "2026-12-16",
+      "hora": "04:00",
+      "kickoffIsoUtc": "2026-12-16T03:00:00.000Z",
+      "kickoffMs": 1797390000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.17,
+          "probCasaOverPct": 79,
+          "cuotaUnder": 4.53,
+          "probCasaUnderPct": 21,
+          "tip": "Over 1.5",
+          "tipCuota": 79,
+          "tipProbPct": 70
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.64,
+          "probCasaOverPct": 58,
+          "cuotaUnder": 2.28,
+          "probCasaUnderPct": 42,
+          "tip": "Over 2.5",
+          "tipCuota": 58,
+          "tipProbPct": 50
+        }
+      }
+    },
+    {
+      "clave": "kisumu-all-stars-vs-spitfire",
+      "url": "/football/match/kisumu-all-stars-vs-spitfire/",
+      "liga": "Kenya: Super League Kenya",
+      "ligaUrl": null,
+      "local": "Kisumu All Stars",
+      "visitante": "Spitfire",
+      "fecha": "2026-12-16",
+      "hora": "04:00",
+      "kickoffIsoUtc": "2026-12-16T03:00:00.000Z",
+      "kickoffMs": 1797390000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.25,
+          "probCasaOverPct": 42,
+          "cuotaUnder": 1.61,
+          "probCasaUnderPct": 58,
+          "tip": "Under 2.5",
+          "tipCuota": 58,
+          "tipProbPct": 33
+        }
+      }
+    },
+    {
+      "clave": "beasat-kermanshah-vs-naft-masjed-soleyman-fc",
+      "url": "/football/match/beasat-kermanshah-vs-naft-masjed-soleyman-fc/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "Beasat Kermanshah",
+      "visitante": "Naft Masjed Soleyman FC",
+      "fecha": "2026-12-16",
+      "hora": "04:30",
+      "kickoffIsoUtc": "2026-12-16T03:30:00.000Z",
+      "kickoffMs": 1797391800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.45,
+          "probCasaOverPct": 63,
+          "cuotaUnder": 2.47,
+          "probCasaUnderPct": 37,
+          "tip": "Over 1.5",
+          "tipCuota": 63,
+          "tipProbPct": 64
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.55,
+          "probCasaOverPct": 36,
+          "cuotaUnder": 1.43,
+          "probCasaUnderPct": 64,
+          "tip": "Under 2.5",
+          "tipCuota": 64,
+          "tipProbPct": 69
+        }
+      }
+    },
+    {
+      "clave": "havadar-sc-vs-naft-gachsaran",
+      "url": "/football/match/havadar-sc-vs-naft-gachsaran/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "Havadar SC",
+      "visitante": "Naft Gachsaran",
+      "fecha": "2026-12-16",
+      "hora": "04:30",
+      "kickoffIsoUtc": "2026-12-16T03:30:00.000Z",
+      "kickoffMs": 1797391800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.52,
+          "probCasaOverPct": 60,
+          "cuotaUnder": 2.31,
+          "probCasaUnderPct": 40,
+          "tip": "Over 1.5",
+          "tipCuota": 60,
+          "tipProbPct": 53
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.76,
+          "probCasaOverPct": 33,
+          "cuotaUnder": 1.37,
+          "probCasaUnderPct": 67,
+          "tip": "Under 2.5",
+          "tipCuota": 67,
+          "tipProbPct": 73
+        }
+      }
+    },
+    {
+      "clave": "da-nang-vs-song-lam-nghe-an",
+      "url": "/football/match/da-nang-vs-song-lam-nghe-an/",
+      "liga": "Vietnam: V.League Vietnam",
+      "ligaUrl": null,
+      "local": "Da Nang",
+      "visitante": "Song Lam Nghe An",
+      "fecha": "2026-12-16",
+      "hora": "05:00",
+      "kickoffIsoUtc": "2026-12-16T04:00:00.000Z",
+      "kickoffMs": 1797393600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.38,
+          "probCasaOverPct": 66,
+          "cuotaUnder": 2.63,
+          "probCasaUnderPct": 34,
+          "tip": "Over 1.5",
+          "tipCuota": 66,
+          "tipProbPct": 67
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.24,
+          "probCasaOverPct": 41,
+          "cuotaUnder": 1.55,
+          "probCasaUnderPct": 59,
+          "tip": "Under 2.5",
+          "tipCuota": 59,
+          "tipProbPct": 63
+        }
+      }
+    },
+    {
+      "clave": "chennaiyin-fc-vs-inter-kashi",
+      "url": "/football/match/chennaiyin-fc-vs-inter-kashi/",
+      "liga": "India: Super League India",
+      "ligaUrl": null,
+      "local": "Chennaiyin FC",
+      "visitante": "Inter Kashi",
+      "fecha": "2026-12-16",
+      "hora": "05:30",
+      "kickoffIsoUtc": "2026-12-16T04:30:00.000Z",
+      "kickoffMs": 1797395400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.12,
+          "probCasaOverPct": 81,
+          "cuotaUnder": 4.7,
+          "probCasaUnderPct": 19,
+          "tip": "Over 1.5",
+          "tipCuota": 81,
+          "tipProbPct": 70
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.5,
+          "probCasaOverPct": 60,
+          "cuotaUnder": 2.28,
+          "probCasaUnderPct": 40,
+          "tip": "Over 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 40
+        }
+      }
+    },
+    {
+      "clave": "ario-islamshahr-vs-khalij-fars-mahshahr",
+      "url": "/football/match/ario-islamshahr-vs-khalij-fars-mahshahr/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "Ario Islamshahr",
+      "visitante": "Shahin Bandar Ameri",
+      "fecha": "2026-12-16",
+      "hora": "05:30",
+      "kickoffIsoUtc": "2026-12-16T04:30:00.000Z",
+      "kickoffMs": 1797395400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 100,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.51,
+          "probCasaOverPct": 61,
+          "cuotaUnder": 2.33,
+          "probCasaUnderPct": 39,
+          "tip": "Over 1.5",
+          "tipCuota": 61,
+          "tipProbPct": 62
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.56,
+          "probCasaOverPct": 35,
+          "cuotaUnder": 1.4,
+          "probCasaUnderPct": 65,
+          "tip": "Under 2.5",
+          "tipCuota": 65,
+          "tipProbPct": 69
+        }
+      }
+    },
+    {
+      "clave": "mes-rafsanjan-vs-saipa",
+      "url": "/football/match/mes-rafsanjan-vs-saipa/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "Mes Rafsanjan",
+      "visitante": "Saipa",
+      "fecha": "2026-12-16",
+      "hora": "05:30",
+      "kickoffIsoUtc": "2026-12-16T04:30:00.000Z",
+      "kickoffMs": 1797395400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.9,
+          "probCasaOverPct": 49,
+          "cuotaUnder": 1.8,
+          "probCasaUnderPct": 51,
+          "tip": "Under 1.5",
+          "tipCuota": 51,
+          "tipProbPct": 56
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 3.6,
+          "probCasaOverPct": 25,
+          "cuotaUnder": 1.23,
+          "probCasaUnderPct": 75,
+          "tip": "Under 2.5",
+          "tipCuota": 75,
+          "tipProbPct": 77
+        }
+      }
+    },
+    {
+      "clave": "fc-fard-vs-mes-sungun",
+      "url": "/football/match/fc-fard-vs-mes-sungun/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "FC Fard",
+      "visitante": "Kara Gostar",
+      "fecha": "2026-12-16",
+      "hora": "05:30",
+      "kickoffIsoUtc": "2026-12-16T04:30:00.000Z",
+      "kickoffMs": 1797395400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 100,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.48,
+          "probCasaOverPct": 62,
+          "cuotaUnder": 2.39,
+          "probCasaUnderPct": 38,
+          "tip": "Over 1.5",
+          "tipCuota": 62,
+          "tipProbPct": 40
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.65,
+          "probCasaOverPct": 35,
+          "cuotaUnder": 1.4,
+          "probCasaUnderPct": 65,
+          "tip": "Under 2.5",
+          "tipCuota": 65,
+          "tipProbPct": 70
+        }
+      }
+    },
+    {
+      "clave": "niroye-zamini-vs-pars-jonoubi-jam",
+      "url": "/football/match/niroye-zamini-vs-pars-jonoubi-jam/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "Niroye Zamini",
+      "visitante": "Pars Jonoubi Jam",
+      "fecha": "2026-12-16",
+      "hora": "06:30",
+      "kickoffIsoUtc": "2026-12-16T05:30:00.000Z",
+      "kickoffMs": 1797399000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.66,
+          "probCasaOverPct": 55,
+          "cuotaUnder": 2.03,
+          "probCasaUnderPct": 45,
+          "tip": "Over 2.5",
+          "tipCuota": 55,
+          "tipProbPct": null
+        }
+      }
+    },
+    {
+      "clave": "inter-u20-vs-r-c-cesena-u20",
+      "url": "/football/match/inter-u20-vs-r-c-cesena-u20/",
+      "liga": "Italy: Coppa Italia Primavera",
+      "ligaUrl": null,
+      "local": "Inter U20",
+      "visitante": "Cesena U20",
+      "fecha": "2026-12-16",
+      "hora": "07:00",
+      "kickoffIsoUtc": "2026-12-16T06:00:00.000Z",
+      "kickoffMs": 1797400800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 180,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.49,
+          "probCasaOverPct": 61,
+          "cuotaUnder": 2.37,
+          "probCasaUnderPct": 39,
+          "tip": "Over 2.5",
+          "tipCuota": 61,
+          "tipProbPct": 57
+        }
+      }
+    },
+    {
+      "clave": "orlando-pirates-vs-richards-bay",
+      "url": "/football/match/orlando-pirates-vs-richards-bay/",
+      "liga": "South Africa: Betway Premiership (PSL)",
+      "ligaUrl": "/football/south-africa-premier-soccer-league/",
+      "local": "Orlando Pirates",
+      "visitante": "Richards Bay",
+      "fecha": "2026-12-16",
+      "hora": "07:30",
+      "kickoffIsoUtc": "2026-12-16T06:30:00.000Z",
+      "kickoffMs": 1797402600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.28,
+          "probCasaOverPct": 71,
+          "cuotaUnder": 3.08,
+          "probCasaUnderPct": 29,
+          "tip": "Over 1.5",
+          "tipCuota": 71,
+          "tipProbPct": 83
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.93,
+          "probCasaOverPct": 48,
+          "cuotaUnder": 1.75,
+          "probCasaUnderPct": 52,
+          "tip": "Under 2.5",
+          "tipCuota": 52,
+          "tipProbPct": 49
+        }
+      }
+    },
+    {
+      "clave": "highbury-vs-midlands-wand",
+      "url": "/football/match/highbury-vs-midlands-wand/",
+      "liga": "South Africa: National First Division South Africa",
+      "ligaUrl": null,
+      "local": "Highbury",
+      "visitante": "Midlands Wand.",
+      "fecha": "2026-12-16",
+      "hora": "07:30",
+      "kickoffIsoUtc": "2026-12-16T06:30:00.000Z",
+      "kickoffMs": 1797402600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.44,
+          "probCasaOverPct": 63,
+          "cuotaUnder": 2.43,
+          "probCasaUnderPct": 37,
+          "tip": "Over 1.5",
+          "tipCuota": 63,
+          "tipProbPct": 70
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.44,
+          "probCasaOverPct": 38,
+          "cuotaUnder": 1.47,
+          "probCasaUnderPct": 62,
+          "tip": "Under 2.5",
+          "tipCuota": 62,
+          "tipProbPct": 53
+        }
+      }
+    },
+    {
+      "clave": "orbit-college-vs-the-bees",
+      "url": "/football/match/orbit-college-vs-the-bees/",
+      "liga": "South Africa: National First Division South Africa",
+      "ligaUrl": null,
+      "local": "Orbit College",
+      "visitante": "The Bees",
+      "fecha": "2026-12-16",
+      "hora": "07:30",
+      "kickoffIsoUtc": "2026-12-16T06:30:00.000Z",
+      "kickoffMs": 1797402600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.51,
+          "probCasaOverPct": 60,
+          "cuotaUnder": 2.26,
+          "probCasaUnderPct": 40,
+          "tip": "Over 1.5",
+          "tipCuota": 60,
+          "tipProbPct": 63
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.69,
+          "probCasaOverPct": 34,
+          "cuotaUnder": 1.39,
+          "probCasaUnderPct": 66,
+          "tip": "Under 2.5",
+          "tipCuota": 66,
+          "tipProbPct": 60
+        }
+      }
+    },
+    {
+      "clave": "naft-bandar-abbas-vs-shenavarsazi-qeshm",
+      "url": "/football/match/naft-bandar-abbas-vs-shenavarsazi-qeshm/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "Naft Bandar Abbas",
+      "visitante": "Qeshm Island",
+      "fecha": "2026-12-16",
+      "hora": "07:45",
+      "kickoffIsoUtc": "2026-12-16T06:45:00.000Z",
+      "kickoffMs": 1797403500000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 100,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.83,
+          "probCasaOverPct": 50,
+          "cuotaUnder": 1.83,
+          "probCasaUnderPct": 50,
+          "tip": "Over 1.5",
+          "tipCuota": 50,
+          "tipProbPct": 53
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 3.5,
+          "probCasaOverPct": 26,
+          "cuotaUnder": 1.22,
+          "probCasaUnderPct": 74,
+          "tip": "Under 2.5",
+          "tipCuota": 74,
+          "tipProbPct": 70
+        }
+      }
+    },
+    {
+      "clave": "hyderabad-fc-vs-odisha-fc",
+      "url": "/football/match/hyderabad-fc-vs-odisha-fc/",
+      "liga": "India: Super League India",
+      "ligaUrl": null,
+      "local": "SC Delhi",
+      "visitante": "Odisha FC",
+      "fecha": "2026-12-16",
+      "hora": "08:00",
+      "kickoffIsoUtc": "2026-12-16T07:00:00.000Z",
+      "kickoffMs": 1797404400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 100,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.13,
+          "probCasaOverPct": 80,
+          "cuotaUnder": 4.5,
+          "probCasaUnderPct": 20,
+          "tip": "Over 1.5",
+          "tipCuota": 80,
+          "tipProbPct": 80
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.57,
+          "probCasaOverPct": 58,
+          "cuotaUnder": 2.2,
+          "probCasaUnderPct": 42,
+          "tip": "Over 2.5",
+          "tipCuota": 58,
+          "tipProbPct": 58
+        }
+      }
+    },
+    {
+      "clave": "al-fateh-vs-al-kholood",
+      "url": "/football/match/al-fateh-vs-al-kholood/",
+      "liga": "Saudi Arabia: Pro League Saudi Arabia",
+      "ligaUrl": "/football/saudi-arabia-1-division/",
+      "local": "Al Fateh FC",
+      "visitante": "Al Kholood",
+      "fecha": "2026-12-16",
+      "hora": "08:30",
+      "kickoffIsoUtc": "2026-12-16T07:30:00.000Z",
+      "kickoffMs": 1797406200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 180,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.1,
+          "probCasaOverPct": 82,
+          "cuotaUnder": 4.87,
+          "probCasaUnderPct": 18,
+          "tip": "Over 1.5",
+          "tipCuota": 82,
+          "tipProbPct": 80
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.45,
+          "probCasaOverPct": 63,
+          "cuotaUnder": 2.44,
+          "probCasaUnderPct": 37,
+          "tip": "Over 2.5",
+          "tipCuota": 63,
+          "tipProbPct": 63
+        }
+      }
+    },
+    {
+      "clave": "al-shabab-vs-neom-sc",
+      "url": "/football/match/al-shabab-vs-neom-sc/",
+      "liga": "Saudi Arabia: Pro League Saudi Arabia",
+      "ligaUrl": "/football/saudi-arabia-1-division/",
+      "local": "Al Shabab",
+      "visitante": "Neom SC",
+      "fecha": "2026-12-16",
+      "hora": "08:45",
+      "kickoffIsoUtc": "2026-12-16T07:45:00.000Z",
+      "kickoffMs": 1797407100000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.17,
+          "probCasaOverPct": 78,
+          "cuotaUnder": 4.06,
+          "probCasaUnderPct": 22,
+          "tip": "Over 1.5",
+          "tipCuota": 78,
+          "tipProbPct": 70
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.67,
+          "probCasaOverPct": 56,
+          "cuotaUnder": 2.12,
+          "probCasaUnderPct": 44,
+          "tip": "Over 2.5",
+          "tipCuota": 56,
+          "tipProbPct": 40
+        }
+      }
+    },
+    {
+      "clave": "al-mokawloon-al-arab-vs-future-fc",
+      "url": "/football/match/al-mokawloon-al-arab-vs-future-fc/",
+      "liga": "Egypt: Premier League Egypt",
+      "ligaUrl": "/football/egypt-premier-league/",
+      "local": "Al Mokawloon Al Arab",
+      "visitante": "Modern Sport FC",
+      "fecha": "2026-12-16",
+      "hora": "09:00",
+      "kickoffIsoUtc": "2026-12-16T08:00:00.000Z",
+      "kickoffMs": 1797408000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 100,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.59,
+          "probCasaOverPct": 58,
+          "cuotaUnder": 2.17,
+          "probCasaUnderPct": 42,
+          "tip": "Over 1.5",
+          "tipCuota": 58,
+          "tipProbPct": 70
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.83,
+          "probCasaOverPct": 32,
+          "cuotaUnder": 1.33,
+          "probCasaUnderPct": 68,
+          "tip": "Under 2.5",
+          "tipCuota": 68,
+          "tipProbPct": 70
+        }
+      }
+    },
+    {
+      "clave": "atalanta-u20-vs-juventus-u20",
+      "url": "/football/match/atalanta-u20-vs-juventus-u20/",
+      "liga": "Italy: Coppa Italia Primavera",
+      "ligaUrl": null,
+      "local": "Atalanta U20",
+      "visitante": "Juventus U20",
+      "fecha": "2026-12-16",
+      "hora": "09:00",
+      "kickoffIsoUtc": "2026-12-16T08:00:00.000Z",
+      "kickoffMs": 1797408000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.49,
+          "probCasaOverPct": 62,
+          "cuotaUnder": 2.38,
+          "probCasaUnderPct": 38,
+          "tip": "Over 2.5",
+          "tipCuota": 62,
+          "tipProbPct": 50
+        }
+      }
+    },
+    {
+      "clave": "al-fayha-vs-al-nassr-fc",
+      "url": "/football/match/al-fayha-vs-al-nassr-fc/",
+      "liga": "Saudi Arabia: Pro League Saudi Arabia",
+      "ligaUrl": "/football/saudi-arabia-1-division/",
+      "local": "Al-Fayha",
+      "visitante": "Al Nassr FC",
+      "fecha": "2026-12-16",
+      "hora": "10:00",
+      "kickoffIsoUtc": "2026-12-16T09:00:00.000Z",
+      "kickoffMs": 1797411600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.08,
+          "probCasaOverPct": 83,
+          "cuotaUnder": 5.42,
+          "probCasaUnderPct": 17,
+          "tip": "Over 1.5",
+          "tipCuota": 83,
+          "tipProbPct": 83
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.39,
+          "probCasaOverPct": 66,
+          "cuotaUnder": 2.64,
+          "probCasaUnderPct": 34,
+          "tip": "Over 2.5",
+          "tipCuota": 66,
+          "tipProbPct": 79
+        }
+      }
+    },
+    {
+      "clave": "lamontville-golden-arrows-vs-polokwane-city",
+      "url": "/football/match/lamontville-golden-arrows-vs-polokwane-city/",
+      "liga": "South Africa: Betway Premiership (PSL)",
+      "ligaUrl": "/football/south-africa-premier-soccer-league/",
+      "local": "Lamontville Golden Arrows",
+      "visitante": "Polokwane City",
+      "fecha": "2026-12-16",
+      "hora": "10:00",
+      "kickoffIsoUtc": "2026-12-16T09:00:00.000Z",
+      "kickoffMs": 1797411600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.51,
+          "probCasaOverPct": 61,
+          "cuotaUnder": 2.33,
+          "probCasaUnderPct": 39,
+          "tip": "Over 1.5",
+          "tipCuota": 61,
+          "tipProbPct": 47
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.59,
+          "probCasaOverPct": 35,
+          "cuotaUnder": 1.39,
+          "probCasaUnderPct": 65,
+          "tip": "Under 2.5",
+          "tipCuota": 65,
+          "tipProbPct": 77
+        }
+      }
+    },
+    {
+      "clave": "aek-athens-vs-atromitos",
+      "url": "/football/match/aek-athens-vs-atromitos/",
+      "liga": "Greece: Super League Greece",
+      "ligaUrl": "/football/greece-super-league/",
+      "local": "AEK Athens",
+      "visitante": "Atromitos",
+      "fecha": "2026-12-16",
+      "hora": "11:00",
+      "kickoffIsoUtc": "2026-12-16T10:00:00.000Z",
+      "kickoffMs": 1797415200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.18,
+          "probCasaOverPct": 76,
+          "cuotaUnder": 3.84,
+          "probCasaUnderPct": 24,
+          "tip": "Over 1.5",
+          "tipCuota": 76,
+          "tipProbPct": 77
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.7,
+          "probCasaOverPct": 55,
+          "cuotaUnder": 2.08,
+          "probCasaUnderPct": 45,
+          "tip": "Over 2.5",
+          "tipCuota": 55,
+          "tipProbPct": 62
+        }
+      }
+    },
+    {
+      "clave": "asil-lysi-vs-ypsonas",
+      "url": "/football/match/asil-lysi-vs-ypsonas/",
+      "liga": "Cyprus: Cypriot Cup",
+      "ligaUrl": null,
+      "local": "ASIL Lysi",
+      "visitante": "Krasava Ypsonas FC",
+      "fecha": "2026-12-16",
+      "hora": "11:00",
+      "kickoffIsoUtc": "2026-12-16T10:00:00.000Z",
+      "kickoffMs": 1797415200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 180,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.18,
+          "probCasaOverPct": 77,
+          "cuotaUnder": 3.88,
+          "probCasaUnderPct": 23,
+          "tip": "Over 1.5",
+          "tipCuota": 77,
+          "tipProbPct": null
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.67,
+          "probCasaOverPct": 55,
+          "cuotaUnder": 2.04,
+          "probCasaUnderPct": 45,
+          "tip": "Over 2.5",
+          "tipCuota": 55,
+          "tipProbPct": null
+        }
+      }
+    },
+    {
+      "clave": "sc-villa-vs-vipers-sc",
+      "url": "/football/match/sc-villa-vs-vipers-sc/",
+      "liga": "Uganda: Premier League Uganda",
+      "ligaUrl": null,
+      "local": "SC Villa",
+      "visitante": "Vipers SC",
+      "fecha": "2026-12-16",
+      "hora": "11:00",
+      "kickoffIsoUtc": "2026-12-16T10:00:00.000Z",
+      "kickoffMs": 1797415200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.45,
+          "probCasaOverPct": 64,
+          "cuotaUnder": 2.55,
+          "probCasaUnderPct": 36,
+          "tip": "Over 1.5",
+          "tipCuota": 64,
+          "tipProbPct": 57
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.36,
+          "probCasaOverPct": 39,
+          "cuotaUnder": 1.52,
+          "probCasaUnderPct": 61,
+          "tip": "Under 2.5",
+          "tipCuota": 61,
+          "tipProbPct": 73
+        }
+      }
+    },
+    {
+      "clave": "bologna-u20-vs-fiorentina-u20",
+      "url": "/football/match/bologna-u20-vs-fiorentina-u20/",
+      "liga": "Italy: Coppa Italia Primavera",
+      "ligaUrl": null,
+      "local": "Bologna U20",
+      "visitante": "Fiorentina U20",
+      "fecha": "2026-12-16",
+      "hora": "11:00",
+      "kickoffIsoUtc": "2026-12-16T10:00:00.000Z",
+      "kickoffMs": 1797415200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.23,
+          "probCasaOverPct": 74,
+          "cuotaUnder": 3.56,
+          "probCasaUnderPct": 26,
+          "tip": "Over 2.5",
+          "tipCuota": 74,
+          "tipProbPct": 83
+        }
+      }
+    },
+    {
+      "clave": "ac-milan-u20-vs-parma-u20",
+      "url": "/football/match/ac-milan-u20-vs-parma-u20/",
+      "liga": "Italy: Coppa Italia Primavera",
+      "ligaUrl": null,
+      "local": "AC Milan U20",
+      "visitante": "Parma U20",
+      "fecha": "2026-12-16",
+      "hora": "11:00",
+      "kickoffIsoUtc": "2026-12-16T10:00:00.000Z",
+      "kickoffMs": 1797415200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.46,
+          "probCasaOverPct": 63,
+          "cuotaUnder": 2.45,
+          "probCasaUnderPct": 37,
+          "tip": "Over 2.5",
+          "tipCuota": 63,
+          "tipProbPct": 48
+        }
+      }
+    },
+    {
+      "clave": "feyenoord-vs-gvvv-veenendaal",
+      "url": "/football/match/feyenoord-vs-gvvv-veenendaal/",
+      "liga": "Netherlands: KNVB Cup Netherlands",
+      "ligaUrl": null,
+      "local": "Feyenoord",
+      "visitante": "GVVV Veenendaal",
+      "fecha": "2026-12-16",
+      "hora": "11:45",
+      "kickoffIsoUtc": "2026-12-16T10:45:00.000Z",
+      "kickoffMs": 1797417900000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.01,
+          "probCasaOverPct": 90,
+          "cuotaUnder": 8.7,
+          "probCasaUnderPct": 10,
+          "tip": "Over 1.5",
+          "tipCuota": 90,
+          "tipProbPct": 87
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.19,
+          "probCasaOverPct": 76,
+          "cuotaUnder": 3.78,
+          "probCasaUnderPct": 24,
+          "tip": "Over 2.5",
+          "tipCuota": 76,
+          "tipProbPct": 77
+        }
+      }
+    },
+    {
+      "clave": "enppi-vs-tala-ea-el-gaish",
+      "url": "/football/match/enppi-vs-tala-ea-el-gaish/",
+      "liga": "Egypt: Premier League Egypt",
+      "ligaUrl": "/football/egypt-premier-league/",
+      "local": "Al Sharkeyah-ENPPI",
+      "visitante": "Tala'ea El Gaish",
+      "fecha": "2026-12-16",
+      "hora": "12:00",
+      "kickoffIsoUtc": "2026-12-16T11:00:00.000Z",
+      "kickoffMs": 1797418800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 180,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.55,
+          "probCasaOverPct": 59,
+          "cuotaUnder": 2.24,
+          "probCasaUnderPct": 41,
+          "tip": "Over 1.5",
+          "tipCuota": 59,
+          "tipProbPct": 63
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.63,
+          "probCasaOverPct": 34,
+          "cuotaUnder": 1.38,
+          "probCasaUnderPct": 66,
+          "tip": "Under 2.5",
+          "tipCuota": 66,
+          "tipProbPct": 60
+        }
+      }
+    },
+    {
+      "clave": "al-masry-sc-vs-ghazl-al-mehalla",
+      "url": "/football/match/al-masry-sc-vs-ghazl-al-mehalla/",
+      "liga": "Egypt: Premier League Egypt",
+      "ligaUrl": "/football/egypt-premier-league/",
+      "local": "Al Masry SC",
+      "visitante": "Ghazl Al Mahalla",
+      "fecha": "2026-12-16",
+      "hora": "12:00",
+      "kickoffIsoUtc": "2026-12-16T11:00:00.000Z",
+      "kickoffMs": 1797418800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 100,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.39,
+          "probCasaOverPct": 65,
+          "cuotaUnder": 2.59,
+          "probCasaUnderPct": 35,
+          "tip": "Over 1.5",
+          "tipCuota": 65,
+          "tipProbPct": 70
         },
         "2.5": {
           "linea": "2.5",
           "cuotaOver": 2.29,
-          "probCasaOverPct": 41,
-          "cuotaUnder": 1.57,
-          "probCasaUnderPct": 59,
-          "tip": "U2.5",
-          "tipCuota": 1.57,
-          "tipProbPct": 59
+          "probCasaOverPct": 40,
+          "cuotaUnder": 1.53,
+          "probCasaUnderPct": 60,
+          "tip": "Under 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 57
+        }
+      }
+    },
+    {
+      "clave": "lusitania-lourosa-vs-maritimo",
+      "url": "/football/match/lusitania-lourosa-vs-maritimo/",
+      "liga": "Portugal: Taca de Portugal",
+      "ligaUrl": null,
+      "local": "Lusitania Lourosa",
+      "visitante": "Maritimo",
+      "fecha": "2026-12-16",
+      "hora": "12:00",
+      "kickoffIsoUtc": "2026-12-16T11:00:00.000Z",
+      "kickoffMs": 1797418800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.28,
+          "probCasaOverPct": 73,
+          "cuotaUnder": 3.5,
+          "probCasaUnderPct": 27,
+          "tip": "Over 1.5",
+          "tipCuota": 73,
+          "tipProbPct": null
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.9,
+          "probCasaOverPct": 50,
+          "cuotaUnder": 1.9,
+          "probCasaUnderPct": 50,
+          "tip": "Over 2.5",
+          "tipCuota": 50,
+          "tipProbPct": null
+        }
+      }
+    },
+    {
+      "clave": "albacete-vs-castellon",
+      "url": "/football/match/albacete-vs-castellon/",
+      "liga": "Spain: Copa del Rey Spain",
+      "ligaUrl": null,
+      "local": "Albacete",
+      "visitante": "Castellon",
+      "fecha": "2026-12-16",
+      "hora": "12:00",
+      "kickoffIsoUtc": "2026-12-16T11:00:00.000Z",
+      "kickoffMs": 1797418800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.17,
+          "probCasaOverPct": 78,
+          "cuotaUnder": 4.25,
+          "probCasaUnderPct": 22,
+          "tip": "Over 1.5",
+          "tipCuota": 78,
+          "tipProbPct": 80
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.66,
+          "probCasaOverPct": 57,
+          "cuotaUnder": 2.23,
+          "probCasaUnderPct": 43,
+          "tip": "Over 2.5",
+          "tipCuota": 57,
+          "tipProbPct": 53
+        }
+      }
+    },
+    {
+      "clave": "deportivo-alaves-2-vs-girona",
+      "url": "/football/match/deportivo-alaves-2-vs-girona/",
+      "liga": "Spain: Copa del Rey Spain",
+      "ligaUrl": null,
+      "local": "Deportivo Alaves",
+      "visitante": "Girona",
+      "fecha": "2026-12-16",
+      "hora": "12:00",
+      "kickoffIsoUtc": "2026-12-16T11:00:00.000Z",
+      "kickoffMs": 1797418800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.23,
+          "probCasaOverPct": 75,
+          "cuotaUnder": 3.6,
+          "probCasaUnderPct": 25,
+          "tip": "Over 1.5",
+          "tipCuota": 75,
+          "tipProbPct": 73
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.85,
+          "probCasaOverPct": 51,
+          "cuotaUnder": 1.96,
+          "probCasaUnderPct": 49,
+          "tip": "Over 2.5",
+          "tipCuota": 51,
+          "tipProbPct": 50
+        }
+      }
+    },
+    {
+      "clave": "olympic-de-charleroi-vs-union-rochefortoise",
+      "url": "/football/match/olympic-de-charleroi-vs-union-rochefortoise/",
+      "liga": "Belgium: National Division 1 Belgium",
+      "ligaUrl": null,
+      "local": "Olympic de Charleroi",
+      "visitante": "Union Rochefortoise",
+      "fecha": "2026-12-16",
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-16T12:00:00.000Z",
+      "kickoffMs": 1797422400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.14,
+          "probCasaOverPct": 79,
+          "cuotaUnder": 4.35,
+          "probCasaUnderPct": 21,
+          "tip": "Over 1.5",
+          "tipCuota": 79,
+          "tipProbPct": 80
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.55,
+          "probCasaOverPct": 59,
+          "cuotaUnder": 2.24,
+          "probCasaUnderPct": 41,
+          "tip": "Over 2.5",
+          "tipCuota": 59,
+          "tipProbPct": 53
+        }
+      }
+    },
+    {
+      "clave": "beerschot-vs-club-brugge-nxt",
+      "url": "/football/match/beerschot-vs-club-brugge-nxt/",
+      "liga": "Belgium: Challenger Pro League Belgium",
+      "ligaUrl": null,
+      "local": "Beerschot",
+      "visitante": "Club Brugge NXT",
+      "fecha": "2026-12-16",
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-16T12:00:00.000Z",
+      "kickoffMs": 1797422400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.06,
+          "probCasaOverPct": 85,
+          "cuotaUnder": 6.2,
+          "probCasaUnderPct": 15,
+          "tip": "Over 1.5",
+          "tipCuota": 85,
+          "tipProbPct": 77
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.33,
+          "probCasaOverPct": 68,
+          "cuotaUnder": 2.83,
+          "probCasaUnderPct": 32,
+          "tip": "Over 2.5",
+          "tipCuota": 68,
+          "tipProbPct": 64
+        }
+      }
+    },
+    {
+      "clave": "birmingham-city-women-vs-nottingham-forest-wfc",
+      "url": "/football/match/birmingham-city-women-vs-nottingham-forest-wfc/",
+      "liga": "England: WSL Cup England",
+      "ligaUrl": null,
+      "local": "Birmingham City Women",
+      "visitante": "Nottingham Forest WFC",
+      "fecha": "2026-12-16",
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-16T12:00:00.000Z",
+      "kickoffMs": 1797422400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.11,
+          "probCasaOverPct": 82,
+          "cuotaUnder": 5.2,
+          "probCasaUnderPct": 18,
+          "tip": "Over 1.5",
+          "tipCuota": 82,
+          "tipProbPct": 81
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.5,
+          "probCasaOverPct": 60,
+          "cuotaUnder": 2.28,
+          "probCasaUnderPct": 40,
+          "tip": "Over 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 50
+        }
+      }
+    },
+    {
+      "clave": "az-alkmaar-vs-hoek",
+      "url": "/football/match/az-alkmaar-vs-hoek/",
+      "liga": "Netherlands: KNVB Cup Netherlands",
+      "ligaUrl": null,
+      "local": "AZ Alkmaar",
+      "visitante": "Hoek",
+      "fecha": "2026-12-16",
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-16T12:00:00.000Z",
+      "kickoffMs": 1797422400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.03,
+          "probCasaOverPct": 88,
+          "cuotaUnder": 7.6,
+          "probCasaUnderPct": 12,
+          "tip": "Over 1.5",
+          "tipCuota": 88,
+          "tipProbPct": 83
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.22,
+          "probCasaOverPct": 74,
+          "cuotaUnder": 3.48,
+          "probCasaUnderPct": 26,
+          "tip": "Over 2.5",
+          "tipCuota": 74,
+          "tipProbPct": 60
+        }
+      }
+    },
+    {
+      "clave": "jagiellonia-bialystok-vs-pogon-szczecin",
+      "url": "/football/match/jagiellonia-bialystok-vs-pogon-szczecin/",
+      "liga": "Poland: Ekstraklasa Poland",
+      "ligaUrl": "/football/poland-ekstraklasa/",
+      "local": "Jagiellonia Bialystok",
+      "visitante": "Pogon Szczecin",
+      "fecha": "2026-12-16",
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-16T12:00:00.000Z",
+      "kickoffMs": 1797422400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.16,
+          "probCasaOverPct": 78,
+          "cuotaUnder": 4.1,
+          "probCasaUnderPct": 22,
+          "tip": "Over 1.5",
+          "tipCuota": 78,
+          "tipProbPct": 77
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.65,
+          "probCasaOverPct": 56,
+          "cuotaUnder": 2.14,
+          "probCasaUnderPct": 44,
+          "tip": "Over 2.5",
+          "tipCuota": 56,
+          "tipProbPct": 67
+        }
+      }
+    },
+    {
+      "clave": "bristol-city-wfc-vs-london-city-lionesses",
+      "url": "/football/match/bristol-city-wfc-vs-london-city-lionesses/",
+      "liga": "England: WSL Cup England",
+      "ligaUrl": null,
+      "local": "Bristol City WFC",
+      "visitante": "London City Lionesses",
+      "fecha": "2026-12-16",
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-16T12:00:00.000Z",
+      "kickoffMs": 1797422400000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.24,
+          "probCasaOverPct": 73,
+          "cuotaUnder": 3.34,
+          "probCasaUnderPct": 27,
+          "tip": "Over 2.5",
+          "tipCuota": 73,
+          "tipProbPct": 78
+        }
+      }
+    },
+    {
+      "clave": "crystal-palace-vs-sunderland",
+      "url": "/football/match/crystal-palace-vs-sunderland/",
+      "liga": "England: EFL Cup (Carabao Cup)",
+      "ligaUrl": "/football/england-efl-cup/",
+      "local": "Crystal Palace",
+      "visitante": "Sunderland",
+      "fecha": "2026-12-16",
+      "hora": "13:30",
+      "kickoffIsoUtc": "2026-12-16T12:30:00.000Z",
+      "kickoffMs": 1797424200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.32,
+          "probCasaOverPct": 71,
+          "cuotaUnder": 3.3,
+          "probCasaUnderPct": 29,
+          "tip": "Over 1.5",
+          "tipCuota": 71,
+          "tipProbPct": 83
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.06,
+          "probCasaOverPct": 48,
+          "cuotaUnder": 1.89,
+          "probCasaUnderPct": 52,
+          "tip": "Under 2.5",
+          "tipCuota": 52,
+          "tipProbPct": 50
+        }
+      }
+    },
+    {
+      "clave": "larne-vs-limavady",
+      "url": "/football/match/larne-vs-limavady/",
+      "liga": "Northern Ireland: League Cup Northern Ireland",
+      "ligaUrl": null,
+      "local": "Larne",
+      "visitante": "Limavady",
+      "fecha": "2026-12-16",
+      "hora": "13:45",
+      "kickoffIsoUtc": "2026-12-16T12:45:00.000Z",
+      "kickoffMs": 1797425100000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.07,
+          "probCasaOverPct": 85,
+          "cuotaUnder": 5.85,
+          "probCasaUnderPct": 15,
+          "tip": "Over 1.5",
+          "tipCuota": 85,
+          "tipProbPct": 87
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.33,
+          "probCasaOverPct": 68,
+          "cuotaUnder": 2.83,
+          "probCasaUnderPct": 32,
+          "tip": "Over 2.5",
+          "tipCuota": 68,
+          "tipProbPct": 58
+        }
+      }
+    },
+    {
+      "clave": "carrick-rangers-vs-coleraine",
+      "url": "/football/match/carrick-rangers-vs-coleraine/",
+      "liga": "Northern Ireland: League Cup Northern Ireland",
+      "ligaUrl": null,
+      "local": "Carrick Rangers",
+      "visitante": "Coleraine",
+      "fecha": "2026-12-16",
+      "hora": "13:45",
+      "kickoffIsoUtc": "2026-12-16T12:45:00.000Z",
+      "kickoffMs": 1797425100000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.11,
+          "probCasaOverPct": 82,
+          "cuotaUnder": 4.9,
+          "probCasaUnderPct": 18,
+          "tip": "Over 1.5",
+          "tipCuota": 82,
+          "tipProbPct": 87
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.44,
+          "probCasaOverPct": 63,
+          "cuotaUnder": 2.43,
+          "probCasaUnderPct": 37,
+          "tip": "Over 2.5",
+          "tipCuota": 63,
+          "tipProbPct": 70
+        }
+      }
+    },
+    {
+      "clave": "fiorentina-2-vs-ssc-napoli",
+      "url": "/football/match/fiorentina-2-vs-ssc-napoli/",
+      "liga": "Italy: Coppa Italia",
+      "ligaUrl": "/football/italy-coppa-italia/",
+      "local": "Fiorentina",
+      "visitante": "SSC Napoli",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.19,
+          "probCasaOverPct": 79,
+          "cuotaUnder": 4.42,
+          "probCasaUnderPct": 21,
+          "tip": "Over 1.5",
+          "tipCuota": 79,
+          "tipProbPct": 80
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.68,
+          "probCasaOverPct": 58,
+          "cuotaUnder": 2.27,
+          "probCasaUnderPct": 42,
+          "tip": "Over 2.5",
+          "tipCuota": 58,
+          "tipProbPct": 60
+        }
+      }
+    },
+    {
+      "clave": "bournemouth-vs-liverpool",
+      "url": "/football/match/bournemouth-vs-liverpool/",
+      "liga": "England: EFL Cup (Carabao Cup)",
+      "ligaUrl": "/football/england-efl-cup/",
+      "local": "Bournemouth",
+      "visitante": "Liverpool",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.19,
+          "probCasaOverPct": 79,
+          "cuotaUnder": 4.45,
+          "probCasaUnderPct": 21,
+          "tip": "Over 1.5",
+          "tipCuota": 79,
+          "tipProbPct": 90
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.72,
+          "probCasaOverPct": 57,
+          "cuotaUnder": 2.31,
+          "probCasaUnderPct": 43,
+          "tip": "Over 2.5",
+          "tipCuota": 57,
+          "tipProbPct": 63
+        }
+      }
+    },
+    {
+      "clave": "hb-koege-2-vs-sl-benfica",
+      "url": "/football/match/hb-koege-2-vs-sl-benfica/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "HB Koege",
+      "visitante": "SL Benfica",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.07,
+          "probCasaOverPct": 84,
+          "cuotaUnder": 5.75,
+          "probCasaUnderPct": 16,
+          "tip": "Over 1.5",
+          "tipCuota": 84,
+          "tipProbPct": 100
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.38,
+          "probCasaOverPct": 66,
+          "cuotaUnder": 2.63,
+          "probCasaUnderPct": 34,
+          "tip": "Over 2.5",
+          "tipCuota": 66,
+          "tipProbPct": 68
+        }
+      }
+    },
+    {
+      "clave": "chelsea-fc-women-vs-oud-heverlee-leuven",
+      "url": "/football/match/chelsea-fc-women-vs-oud-heverlee-leuven/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "Chelsea FC Women",
+      "visitante": "Oud-Heverlee Leuven",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.01,
+          "probCasaOverPct": 91,
+          "cuotaUnder": 9.8,
+          "probCasaUnderPct": 9,
+          "tip": "Over 1.5",
+          "tipCuota": 91,
+          "tipProbPct": 70
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.17,
+          "probCasaOverPct": 77,
+          "cuotaUnder": 3.98,
+          "probCasaUnderPct": 23,
+          "tip": "Over 2.5",
+          "tipCuota": 77,
+          "tipProbPct": 56
+        }
+      }
+    },
+    {
+      "clave": "austria-wien-w-vs-manchester-city-women",
+      "url": "/football/match/austria-wien-w-vs-manchester-city-women/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "Austria Wien",
+      "visitante": "Manchester City Women",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 180,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.02,
+          "probCasaOverPct": 89,
+          "cuotaUnder": 8.1,
+          "probCasaUnderPct": 11,
+          "tip": "Over 1.5",
+          "tipCuota": 89,
+          "tipProbPct": 87
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.17,
+          "probCasaOverPct": 77,
+          "cuotaUnder": 3.94,
+          "probCasaUnderPct": 23,
+          "tip": "Over 2.5",
+          "tipCuota": 77,
+          "tipProbPct": 70
+        }
+      }
+    },
+    {
+      "clave": "paris-fc-vs-servette",
+      "url": "/football/match/paris-fc-vs-servette/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "Paris FC",
+      "visitante": "Servette",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.07,
+          "probCasaOverPct": 85,
+          "cuotaUnder": 5.9,
+          "probCasaUnderPct": 15,
+          "tip": "Over 1.5",
+          "tipCuota": 85,
+          "tipProbPct": 100
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.36,
+          "probCasaOverPct": 67,
+          "cuotaUnder": 2.7,
+          "probCasaUnderPct": 33,
+          "tip": "Over 2.5",
+          "tipCuota": 67,
+          "tipProbPct": 83
+        }
+      }
+    },
+    {
+      "clave": "arsenal-women-vs-inter",
+      "url": "/football/match/arsenal-women-vs-inter/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "Arsenal Women",
+      "visitante": "Inter",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.07,
+          "probCasaOverPct": 84,
+          "cuotaUnder": 5.75,
+          "probCasaUnderPct": 16,
+          "tip": "Over 1.5",
+          "tipCuota": 84,
+          "tipProbPct": 83
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.36,
+          "probCasaOverPct": 67,
+          "cuotaUnder": 2.7,
+          "probCasaUnderPct": 33,
+          "tip": "Over 2.5",
+          "tipCuota": 67,
+          "tipProbPct": 50
+        }
+      }
+    },
+    {
+      "clave": "real-madrid-femenino-vs-roma",
+      "url": "/football/match/real-madrid-femenino-vs-roma/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "Real Madrid Femenino",
+      "visitante": "Roma",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.04,
+          "probCasaOverPct": 87,
+          "cuotaUnder": 6.75,
+          "probCasaUnderPct": 13,
+          "tip": "Over 1.5",
+          "tipCuota": 87,
+          "tipProbPct": 93
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.28,
+          "probCasaOverPct": 71,
+          "cuotaUnder": 3.08,
+          "probCasaUnderPct": 29,
+          "tip": "Over 2.5",
+          "tipCuota": 71,
+          "tipProbPct": 73
+        }
+      }
+    },
+    {
+      "clave": "bk-haecken-ff-vs-ol-lyonnes",
+      "url": "/football/match/bk-haecken-ff-vs-ol-lyonnes/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "BK Haecken FF",
+      "visitante": "OL Lyonnes",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.03,
+          "probCasaOverPct": 93,
+          "cuotaUnder": 14,
+          "probCasaUnderPct": 7,
+          "tip": "Over 1.5",
+          "tipCuota": 93,
+          "tipProbPct": 87
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.07,
+          "probCasaOverPct": 85,
+          "cuotaUnder": 5.95,
+          "probCasaUnderPct": 15,
+          "tip": "Over 2.5",
+          "tipCuota": 85,
+          "tipProbPct": 80
+        }
+      }
+    },
+    {
+      "clave": "juventus-vs-paris-saint-germain",
+      "url": "/football/match/juventus-vs-paris-saint-germain/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "Juventus",
+      "visitante": "Paris Saint Germain",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.12,
+          "probCasaOverPct": 81,
+          "cuotaUnder": 4.7,
+          "probCasaUnderPct": 19,
+          "tip": "Over 1.5",
+          "tipCuota": 81,
+          "tipProbPct": 90
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.52,
+          "probCasaOverPct": 60,
+          "cuotaUnder": 2.31,
+          "probCasaUnderPct": 40,
+          "tip": "Over 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 53
+        }
+      }
+    },
+    {
+      "clave": "barcelona-vs-bayern-munich",
+      "url": "/football/match/barcelona-vs-bayern-munich/",
+      "liga": "International: Women's Champions League",
+      "ligaUrl": null,
+      "local": "Barcelona",
+      "visitante": "Bayern Munich",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.06,
+          "probCasaOverPct": 86,
+          "cuotaUnder": 6.25,
+          "probCasaUnderPct": 14,
+          "tip": "Over 1.5",
+          "tipCuota": 86,
+          "tipProbPct": 93
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.3,
+          "probCasaOverPct": 70,
+          "cuotaUnder": 2.97,
+          "probCasaUnderPct": 30,
+          "tip": "Over 2.5",
+          "tipCuota": 70,
+          "tipProbPct": 83
+        }
+      }
+    },
+    {
+      "clave": "chapelton-vs-mount-pleasant",
+      "url": "/football/match/chapelton-vs-mount-pleasant/",
+      "liga": "Jamaica: Premier League Jamaica",
+      "ligaUrl": "/football/jamaica-premier-league/",
+      "local": "Chapelton",
+      "visitante": "Mount Pleasant",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.19,
+          "probCasaOverPct": 76,
+          "cuotaUnder": 3.78,
+          "probCasaUnderPct": 24,
+          "tip": "Over 1.5",
+          "tipCuota": 76,
+          "tipProbPct": 73
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.71,
+          "probCasaOverPct": 54,
+          "cuotaUnder": 1.98,
+          "probCasaUnderPct": 46,
+          "tip": "Over 2.5",
+          "tipCuota": 54,
+          "tipProbPct": 47
+        }
+      }
+    },
+    {
+      "clave": "psv-eindhoven-vs-vitesse",
+      "url": "/football/match/psv-eindhoven-vs-vitesse/",
+      "liga": "Netherlands: KNVB Cup Netherlands",
+      "ligaUrl": null,
+      "local": "PSV Eindhoven",
+      "visitante": "Vitesse",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.01,
+          "probCasaOverPct": 91,
+          "cuotaUnder": 10,
+          "probCasaUnderPct": 9,
+          "tip": "Over 1.5",
+          "tipCuota": 91,
+          "tipProbPct": 83
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.13,
+          "probCasaOverPct": 80,
+          "cuotaUnder": 4.5,
+          "probCasaUnderPct": 20,
+          "tip": "Over 2.5",
+          "tipCuota": 80,
+          "tipProbPct": 76
+        }
+      }
+    },
+    {
+      "clave": "osasuna-vs-rayo-majadahonda",
+      "url": "/football/match/osasuna-vs-rayo-majadahonda/",
+      "liga": "Spain: Copa del Rey Spain",
+      "ligaUrl": null,
+      "local": "Osasuna",
+      "visitante": "Rayo Majadahonda",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.19,
+          "probCasaOverPct": 77,
+          "cuotaUnder": 3.98,
+          "probCasaUnderPct": 23,
+          "tip": "Over 1.5",
+          "tipCuota": 77,
+          "tipProbPct": 67
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.76,
+          "probCasaOverPct": 54,
+          "cuotaUnder": 2.08,
+          "probCasaUnderPct": 46,
+          "tip": "Over 2.5",
+          "tipCuota": 54,
+          "tipProbPct": 55
+        }
+      }
+    },
+    {
+      "clave": "cd-mirandes-vs-deportivo-la-coruna",
+      "url": "/football/match/cd-mirandes-vs-deportivo-la-coruna/",
+      "liga": "Spain: Copa del Rey Spain",
+      "ligaUrl": null,
+      "local": "CD Mirandes",
+      "visitante": "Deportivo de A Coruna",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 100,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.18,
+          "probCasaOverPct": 78,
+          "cuotaUnder": 4.1,
+          "probCasaUnderPct": 22,
+          "tip": "Over 1.5",
+          "tipCuota": 78,
+          "tipProbPct": 77
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.72,
+          "probCasaOverPct": 55,
+          "cuotaUnder": 2.13,
+          "probCasaUnderPct": 45,
+          "tip": "Over 2.5",
+          "tipCuota": 55,
+          "tipProbPct": 53
+        }
+      }
+    },
+    {
+      "clave": "sant-andreu-vs-valencia",
+      "url": "/football/match/sant-andreu-vs-valencia/",
+      "liga": "Spain: Copa del Rey Spain",
+      "ligaUrl": null,
+      "local": "Sant Andreu",
+      "visitante": "Valencia",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.24,
+          "probCasaOverPct": 74,
+          "cuotaUnder": 3.52,
+          "probCasaUnderPct": 26,
+          "tip": "Over 1.5",
+          "tipCuota": 74,
+          "tipProbPct": 73
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.89,
+          "probCasaOverPct": 50,
+          "cuotaUnder": 1.92,
+          "probCasaUnderPct": 50,
+          "tip": "Over 2.5",
+          "tipCuota": 50,
+          "tipProbPct": 55
+        }
+      }
+    },
+    {
+      "clave": "arosa-sc-vs-atletico-madrid",
+      "url": "/football/match/arosa-sc-vs-atletico-madrid/",
+      "liga": "Spain: Copa del Rey Spain",
+      "ligaUrl": null,
+      "local": "Arosa SC",
+      "visitante": "Atletico Madrid",
+      "fecha": "2026-12-16",
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-16T13:00:00.000Z",
+      "kickoffMs": 1797426000000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.05,
+          "probCasaOverPct": 87,
+          "cuotaUnder": 6.8,
+          "probCasaUnderPct": 13,
+          "tip": "Over 1.5",
+          "tipCuota": 87,
+          "tipProbPct": 93
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.32,
+          "probCasaOverPct": 70,
+          "cuotaUnder": 3.14,
+          "probCasaUnderPct": 30,
+          "tip": "Over 2.5",
+          "tipCuota": 70,
+          "tipProbPct": null
+        }
+      }
+    },
+    {
+      "clave": "atletico-vs-sporting-cp",
+      "url": "/football/match/atletico-vs-sporting-cp/",
+      "liga": "Portugal: Taca de Portugal",
+      "ligaUrl": null,
+      "local": "Atletico",
+      "visitante": "Sporting CP",
+      "fecha": "2026-12-16",
+      "hora": "14:45",
+      "kickoffIsoUtc": "2026-12-16T13:45:00.000Z",
+      "kickoffMs": 1797428700000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.06,
+          "probCasaOverPct": 87,
+          "cuotaUnder": 6.8,
+          "probCasaUnderPct": 13,
+          "tip": "Over 1.5",
+          "tipCuota": 87,
+          "tipProbPct": null
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.22,
+          "probCasaOverPct": 76,
+          "cuotaUnder": 3.85,
+          "probCasaUnderPct": 24,
+          "tip": "Over 2.5",
+          "tipCuota": 76,
+          "tipProbPct": null
+        }
+      }
+    },
+    {
+      "clave": "bucaramanga-vs-santa-fe",
+      "url": "/football/match/bucaramanga-vs-santa-fe/",
+      "liga": "Colombia: Primera A Colombia",
+      "ligaUrl": null,
+      "local": "Bucaramanga",
+      "visitante": "Santa Fe",
+      "fecha": "2026-12-16",
+      "hora": "18:30",
+      "kickoffIsoUtc": "2026-12-16T17:30:00.000Z",
+      "kickoffMs": 1797442200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.3,
+          "probCasaOverPct": 70,
+          "cuotaUnder": 2.97,
+          "probCasaUnderPct": 30,
+          "tip": "Over 1.5",
+          "tipCuota": 70,
+          "tipProbPct": 77
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.03,
+          "probCasaOverPct": 46,
+          "cuotaUnder": 1.72,
+          "probCasaUnderPct": 54,
+          "tip": "Under 2.5",
+          "tipCuota": 54,
+          "tipProbPct": 60
+        }
+      }
+    },
+    {
+      "clave": "c-s-cartagines-vs-ld-alajuelense",
+      "url": "/football/match/c-s-cartagines-vs-ld-alajuelense/",
+      "liga": "Costa Rica: Primera Division Costa Rica",
+      "ligaUrl": null,
+      "local": "CS Cartagines",
+      "visitante": "LD Alajuelense",
+      "fecha": "2026-12-16",
+      "hora": "20:00",
+      "kickoffIsoUtc": "2026-12-16T19:00:00.000Z",
+      "kickoffMs": 1797447600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-15T15:30:47.657Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.41,
+          "probCasaOverPct": 65,
+          "cuotaUnder": 2.62,
+          "probCasaUnderPct": 35,
+          "tip": "Over 1.5",
+          "tipCuota": 65,
+          "tipProbPct": 63
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.28,
+          "probCasaOverPct": 40,
+          "cuotaUnder": 1.5,
+          "probCasaUnderPct": 60,
+          "tip": "Under 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 50
         }
       }
     }
