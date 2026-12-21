@@ -1,8 +1,8 @@
 {
   "version": "ratingbet-fixtures-v1",
   "fuente": {
-    "generadoEnUtc": "2026-12-21T10:56:58.094Z",
-    "generadoEnMadrid": "lunes, 21 de diciembre de 2026, 11:56:58",
+    "generadoEnUtc": "2026-12-21T21:11:23.213Z",
+    "generadoEnMadrid": "lunes, 21 de diciembre de 2026, 22:11:23",
     "zonaHorariaNegocio": "Europe/Madrid",
     "margenMinutos": 30,
     "ventanaMaxDias": 14,
@@ -14,269 +14,28 @@
       "1.5",
       "2.5"
     ],
-    "totalPartidos": 27,
-    "totalCapturadosBrutos": 68,
-    "descartados": 41,
+    "totalPartidos": 35,
+    "totalCapturadosBrutos": 37,
+    "descartados": 2,
     "muestraDescartados": [
       {
-        "clave": "kcb-vs-shabana",
-        "local": "KCB",
-        "visitante": "Shabana",
-        "hora": "03:00",
+        "clave": "chapelton-vs-montego-bay-united-fc",
+        "local": "Chapelton",
+        "visitante": "Montego Bay United FC",
+        "hora": "16:05",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "bandari-vs-migori-youth",
-        "local": "Bandari",
-        "visitante": "Migori Youth",
-        "hora": "03:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "hai-phong-vs-ho-chi-minh-city-fc",
-        "local": "Hai Phong",
-        "visitante": "Cong An Ho Chi Minh City",
-        "hora": "03:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "cong-an-ha-noi-vs-da-nang",
-        "local": "Cong An Ha Noi",
-        "visitante": "Da Nang",
-        "hora": "03:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "bac-ninh-vs-flc-thanh-hoa",
-        "local": "Bac Ninh",
-        "visitante": "Thanh Hoa FC",
-        "hora": "03:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "roma-u20-vs-sassuolo-u20",
-        "local": "Roma U20",
-        "visitante": "Sassuolo U20",
-        "hora": "04:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "naivas-fc-vs-spitfire",
-        "local": "Naivas FC",
-        "visitante": "Spitfire",
-        "hora": "04:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "kisumu-all-stars-vs-sofapaka",
-        "local": "Kisumu All Stars",
-        "visitante": "Sofapaka",
-        "hora": "04:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "mara-sugar-2-vs-murang-a-seal",
-        "local": "Mara Sugar",
-        "visitante": "Murang'a Seal",
-        "hora": "04:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "ha-noi-fc-vs-nam-dinh",
-        "local": "Ha Noi FC",
-        "visitante": "Nam Dinh",
-        "hora": "04:15",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-nahda-vs-ibri",
-        "local": "Al-Nahda",
-        "visitante": "Ibri",
-        "hora": "04:45",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-nasr-salalah-vs-sohar",
-        "local": "Al-Nasr Salalah",
-        "visitante": "Sohar",
-        "hora": "04:50",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "asteras-tripolis-b-vs-panionios",
-        "local": "Asteras Tripolis B",
-        "visitante": "Panionios",
-        "hora": "05:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "gor-mahia-vs-kenya-police",
-        "local": "Gor Mahia",
-        "visitante": "Kenya Police",
-        "hora": "05:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "inter-kashi-vs-mumbai-city-fc",
-        "local": "Inter Kashi",
-        "visitante": "Mumbai City FC",
-        "hora": "06:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "mardin-fosfatspor-vs-pendikspor",
-        "local": "Mardin 1969 Spor",
-        "visitante": "Pendikspor",
-        "hora": "06:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-hilal-vs-al-riyadh",
-        "local": "Al Hilal",
-        "visitante": "Al Riyadh",
-        "hora": "06:45",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-shabab-3-vs-saham",
-        "local": "Al-Shabab",
-        "visitante": "Saham",
-        "hora": "07:10",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-ittihad-2-vs-al-shabab",
-        "local": "Al Ittihad",
-        "visitante": "Al Shabab",
-        "hora": "09:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "olympiakos-nicosia-vs-pafos-fc",
-        "local": "Olympiakos Nicosia",
-        "visitante": "Pafos FC",
-        "hora": "09:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "omonia-aradippou-vs-ypsonas",
-        "local": "Omonia Aradippou",
-        "visitante": "Krasava Ypsonas FC",
-        "hora": "09:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "union-berlin-2-vs-vfl-wolfsburg",
-        "local": "Union Berlin",
-        "visitante": "VfL Wolfsburg",
-        "hora": "09:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "fc-ashdod-vs-maccabi-kabilio-jaffa",
-        "local": "FC Ashdod",
-        "visitante": "Maccabi Kabilio Jaffa",
-        "hora": "09:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "hapoel-kfar-saba-vs-ironi-modiin",
-        "local": "Hapoel Kfar Saba",
-        "visitante": "Ironi Modiin",
-        "hora": "09:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "bnei-yehuda-tel-aviv-vs-hapoel-kfar-shalem",
-        "local": "Bnei Yehuda Tel Aviv",
-        "visitante": "Hapoel Kfar Shalem",
-        "hora": "09:00",
+        "clave": "arnett-gardens-vs-racing-united",
+        "local": "Arnett Gardens",
+        "visitante": "Racing United",
+        "hora": "19:00",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       }
     ],
     "incidentes": []
   },
   "partidos": [
-    {
-      "clave": "famalicao-vs-fc-porto",
-      "url": "/football/match/famalicao-vs-fc-porto/",
-      "liga": "Portugal: Primeira Liga Portugal",
-      "ligaUrl": "/football/portugal-liga-portugal/",
-      "local": "Famalicao",
-      "visitante": "FC Porto",
-      "fecha": "2026-12-21",
-      "hora": "12:45",
-      "kickoffIsoUtc": "2026-12-21T11:45:00.000Z",
-      "kickoffMs": 1797853500000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.26,
-          "probCasaOverPct": 74,
-          "cuotaUnder": 3.62,
-          "probCasaUnderPct": 26,
-          "tip": "Over 1.5",
-          "tipCuota": 74,
-          "tipProbPct": 77
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.88,
-          "probCasaOverPct": 52,
-          "cuotaUnder": 2,
-          "probCasaUnderPct": 48,
-          "tip": "Over 2.5",
-          "tipCuota": 52,
-          "tipProbPct": 50
-        }
-      }
-    },
-    {
-      "clave": "chapelton-vs-montego-bay-united-fc",
-      "url": "/football/match/chapelton-vs-montego-bay-united-fc/",
-      "liga": "Jamaica: Premier League Jamaica",
-      "ligaUrl": "/football/jamaica-premier-league/",
-      "local": "Chapelton",
-      "visitante": "Montego Bay United FC",
-      "fecha": "2026-12-21",
-      "hora": "14:05",
-      "kickoffIsoUtc": "2026-12-21T13:05:00.000Z",
-      "kickoffMs": 1797858300000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.11,
-          "probCasaOverPct": 83,
-          "cuotaUnder": 5.3,
-          "probCasaUnderPct": 17,
-          "tip": "Over 1.5",
-          "tipCuota": 83,
-          "tipProbPct": 70
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.42,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.49,
-          "probCasaUnderPct": 36,
-          "tip": "Over 2.5",
-          "tipCuota": 64,
-          "tipProbPct": 88
-        }
-      }
-    },
     {
       "clave": "psim-yogyakarta-vs-pskc-kota-cimahi",
       "url": "/football/match/psim-yogyakarta-vs-pskc-kota-cimahi/",
@@ -285,14 +44,14 @@
       "local": "PSIM Yogyakarta",
       "visitante": "Garudayaksa FC",
       "fecha": "2026-12-22",
-      "hora": "00:30",
-      "kickoffIsoUtc": "2026-12-21T23:30:00.000Z",
-      "kickoffMs": 1797895800000,
+      "hora": "02:30",
+      "kickoffIsoUtc": "2026-12-22T01:30:00.000Z",
+      "kickoffMs": 1797903000000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -325,35 +84,35 @@
       "local": "Bali United FC",
       "visitante": "Dewa United FC",
       "fecha": "2026-12-22",
-      "hora": "00:30",
-      "kickoffIsoUtc": "2026-12-21T23:30:00.000Z",
-      "kickoffMs": 1797895800000,
+      "hora": "02:30",
+      "kickoffIsoUtc": "2026-12-22T01:30:00.000Z",
+      "kickoffMs": 1797903000000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.1,
-          "probCasaOverPct": 82,
-          "cuotaUnder": 5.1,
-          "probCasaUnderPct": 18,
+          "cuotaOver": 1.12,
+          "probCasaOverPct": 81,
+          "cuotaUnder": 4.8,
+          "probCasaUnderPct": 19,
           "tip": "Over 1.5",
-          "tipCuota": 82,
+          "tipCuota": 81,
           "tipProbPct": 87
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.42,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.49,
-          "probCasaUnderPct": 36,
+          "cuotaOver": 1.46,
+          "probCasaOverPct": 62,
+          "cuotaUnder": 2.38,
+          "probCasaUnderPct": 38,
           "tip": "Over 2.5",
-          "tipCuota": 64,
-          "tipProbPct": 57
+          "tipCuota": 62,
+          "tipProbPct": 60
         }
       }
     },
@@ -365,14 +124,14 @@
       "local": "Java United F.C.",
       "visitante": "PSS Sleman",
       "fecha": "2026-12-22",
-      "hora": "00:30",
-      "kickoffIsoUtc": "2026-12-21T23:30:00.000Z",
-      "kickoffMs": 1797895800000,
+      "hora": "02:30",
+      "kickoffIsoUtc": "2026-12-22T01:30:00.000Z",
+      "kickoffMs": 1797903000000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -405,21 +164,21 @@
       "local": "Hoang Anh Gia Lai",
       "visitante": "Hong Linh Ha Tinh",
       "fecha": "2026-12-22",
-      "hora": "02:00",
-      "kickoffIsoUtc": "2026-12-22T01:00:00.000Z",
-      "kickoffMs": 1797901200000,
+      "hora": "04:00",
+      "kickoffIsoUtc": "2026-12-22T03:00:00.000Z",
+      "kickoffMs": 1797908400000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.42,
+          "cuotaOver": 1.41,
           "probCasaOverPct": 64,
-          "cuotaUnder": 2.49,
+          "cuotaUnder": 2.52,
           "probCasaUnderPct": 36,
           "tip": "Over 1.5",
           "tipCuota": 64,
@@ -427,13 +186,93 @@
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 2.36,
+          "cuotaOver": 2.33,
           "probCasaOverPct": 39,
-          "cuotaUnder": 1.5,
+          "cuotaUnder": 1.51,
           "probCasaUnderPct": 61,
           "tip": "Under 2.5",
           "tipCuota": 61,
           "tipProbPct": 63
+        }
+      }
+    },
+    {
+      "clave": "fc-fard-vs-saipa",
+      "url": "/football/match/fc-fard-vs-saipa/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "FC Fard",
+      "visitante": "Saipa",
+      "fecha": "2026-12-22",
+      "hora": "04:30",
+      "kickoffIsoUtc": "2026-12-22T03:30:00.000Z",
+      "kickoffMs": 1797910200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.58,
+          "probCasaOverPct": 58,
+          "cuotaUnder": 2.18,
+          "probCasaUnderPct": 42,
+          "tip": "Over 1.5",
+          "tipCuota": 58,
+          "tipProbPct": 60
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.81,
+          "probCasaOverPct": 32,
+          "cuotaUnder": 1.33,
+          "probCasaUnderPct": 68,
+          "tip": "Under 2.5",
+          "tipCuota": 68,
+          "tipProbPct": 67
+        }
+      }
+    },
+    {
+      "clave": "mes-kerman-vs-pars-jonoubi-jam",
+      "url": "/football/match/mes-kerman-vs-pars-jonoubi-jam/",
+      "liga": "Iran: Azadegan League Iran",
+      "ligaUrl": null,
+      "local": "Mes Kerman",
+      "visitante": "Pars Jonoubi Jam",
+      "fecha": "2026-12-22",
+      "hora": "04:30",
+      "kickoffIsoUtc": "2026-12-22T03:30:00.000Z",
+      "kickoffMs": 1797910200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.71,
+          "probCasaOverPct": 54,
+          "cuotaUnder": 1.98,
+          "probCasaUnderPct": 46,
+          "tip": "Over 1.5",
+          "tipCuota": 54,
+          "tipProbPct": 53
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 3.14,
+          "probCasaOverPct": 29,
+          "cuotaUnder": 1.27,
+          "probCasaUnderPct": 71,
+          "tip": "Under 2.5",
+          "tipCuota": 71,
+          "tipProbPct": 77
         }
       }
     },
@@ -445,14 +284,14 @@
       "local": "Ninh Binh Club",
       "visitante": "Viettel",
       "fecha": "2026-12-22",
-      "hora": "03:00",
-      "kickoffIsoUtc": "2026-12-22T02:00:00.000Z",
-      "kickoffMs": 1797904800000,
+      "hora": "05:00",
+      "kickoffIsoUtc": "2026-12-22T04:00:00.000Z",
+      "kickoffMs": 1797912000000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -478,6 +317,46 @@
       }
     },
     {
+      "clave": "bengaluru-fc-vs-punjab-fc",
+      "url": "/football/match/bengaluru-fc-vs-punjab-fc/",
+      "liga": "India: Super League India",
+      "ligaUrl": null,
+      "local": "Bengaluru FC",
+      "visitante": "Punjab FC",
+      "fecha": "2026-12-22",
+      "hora": "05:30",
+      "kickoffIsoUtc": "2026-12-22T04:30:00.000Z",
+      "kickoffMs": 1797913800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.23,
+          "probCasaOverPct": 74,
+          "cuotaUnder": 3.42,
+          "probCasaUnderPct": 26,
+          "tip": "Over 1.5",
+          "tipCuota": 74,
+          "tipProbPct": 73
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.83,
+          "probCasaOverPct": 50,
+          "cuotaUnder": 1.83,
+          "probCasaUnderPct": 50,
+          "tip": "Over 2.5",
+          "tipCuota": 50,
+          "tipProbPct": null
+        }
+      }
+    },
+    {
       "clave": "persija-jakarta-vs-persijap-jepara",
       "url": "/football/match/persija-jakarta-vs-persijap-jepara/",
       "liga": "Indonesia: Liga 1 Indonesia",
@@ -485,14 +364,14 @@
       "local": "Persija Jakarta",
       "visitante": "Persijap Jepara",
       "fecha": "2026-12-22",
-      "hora": "04:00",
-      "kickoffIsoUtc": "2026-12-22T03:00:00.000Z",
-      "kickoffMs": 1797908400000,
+      "hora": "06:00",
+      "kickoffIsoUtc": "2026-12-22T05:00:00.000Z",
+      "kickoffMs": 1797915600000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -525,14 +404,14 @@
       "local": "Persebaya Surabaya",
       "visitante": "Persik",
       "fecha": "2026-12-22",
-      "hora": "04:00",
-      "kickoffIsoUtc": "2026-12-22T03:00:00.000Z",
-      "kickoffMs": 1797908400000,
+      "hora": "06:00",
+      "kickoffIsoUtc": "2026-12-22T05:00:00.000Z",
+      "kickoffMs": 1797915600000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -558,6 +437,116 @@
       }
     },
     {
+      "clave": "bangkok-united-vs-chiangrai-united",
+      "url": "/football/match/bangkok-united-vs-chiangrai-united/",
+      "liga": "Thailand: Thai League Thailand",
+      "ligaUrl": null,
+      "local": "Bangkok United",
+      "visitante": "Chiangrai United",
+      "fecha": "2026-12-22",
+      "hora": "06:00",
+      "kickoffIsoUtc": "2026-12-22T05:00:00.000Z",
+      "kickoffMs": 1797915600000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.23,
+          "probCasaOverPct": 74,
+          "cuotaUnder": 3.42,
+          "probCasaUnderPct": 26,
+          "tip": "Over 1.5",
+          "tipCuota": 74,
+          "tipProbPct": 77
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.78,
+          "probCasaOverPct": 52,
+          "cuotaUnder": 1.89,
+          "probCasaUnderPct": 48,
+          "tip": "Over 2.5",
+          "tipCuota": 52,
+          "tipProbPct": 37
+        }
+      }
+    },
+    {
+      "clave": "al-samail-vs-oman-fc",
+      "url": "/football/match/al-samail-vs-oman-fc/",
+      "liga": "Oman: Professional League Oman",
+      "ligaUrl": null,
+      "local": "Al-Samail",
+      "visitante": "Oman FC",
+      "fecha": "2026-12-22",
+      "hora": "06:45",
+      "kickoffIsoUtc": "2026-12-22T05:45:00.000Z",
+      "kickoffMs": 1797918300000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.24,
+          "probCasaOverPct": 73,
+          "cuotaUnder": 3.34,
+          "probCasaUnderPct": 27,
+          "tip": "Over 1.5",
+          "tipCuota": 73,
+          "tipProbPct": 67
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.84,
+          "probCasaOverPct": 50,
+          "cuotaUnder": 1.83,
+          "probCasaUnderPct": 50,
+          "tip": "Under 2.5",
+          "tipCuota": 50,
+          "tipProbPct": 33
+        }
+      }
+    },
+    {
+      "clave": "esperance-vs-zarzis",
+      "url": "/football/match/esperance-vs-zarzis/",
+      "liga": "Tunisia: Ligue I Tunisia",
+      "ligaUrl": null,
+      "local": "Esperance",
+      "visitante": "Zarzis",
+      "fecha": "2026-12-22",
+      "hora": "07:00",
+      "kickoffIsoUtc": "2026-12-22T06:00:00.000Z",
+      "kickoffMs": 1797919200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 1.95,
+          "probCasaOverPct": 49,
+          "cuotaUnder": 1.85,
+          "probCasaUnderPct": 51,
+          "tip": "Under 2.5",
+          "tipCuota": 51,
+          "tipProbPct": 17
+        }
+      }
+    },
+    {
       "clave": "express-fc-vs-maroons-fc",
       "url": "/football/match/express-fc-vs-maroons-fc/",
       "liga": "Uganda: Premier League Uganda",
@@ -565,14 +554,14 @@
       "local": "Express FC",
       "visitante": "Maroons FC",
       "fecha": "2026-12-22",
-      "hora": "05:00",
-      "kickoffIsoUtc": "2026-12-22T04:00:00.000Z",
-      "kickoffMs": 1797912000000,
+      "hora": "07:00",
+      "kickoffIsoUtc": "2026-12-22T06:00:00.000Z",
+      "kickoffMs": 1797919200000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "2.5": {
@@ -588,6 +577,36 @@
       }
     },
     {
+      "clave": "police-vs-ura-fc",
+      "url": "/football/match/police-vs-ura-fc/",
+      "liga": "Uganda: Premier League Uganda",
+      "ligaUrl": null,
+      "local": "Police",
+      "visitante": "URA FC",
+      "fecha": "2026-12-22",
+      "hora": "07:00",
+      "kickoffIsoUtc": "2026-12-22T06:00:00.000Z",
+      "kickoffMs": 1797919200000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.35,
+          "probCasaOverPct": 40,
+          "cuotaUnder": 1.57,
+          "probCasaUnderPct": 60,
+          "tip": "Under 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 67
+        }
+      }
+    },
+    {
       "clave": "bul-fc-vs-mbarara-city",
       "url": "/football/match/bul-fc-vs-mbarara-city/",
       "liga": "Uganda: Premier League Uganda",
@@ -595,14 +614,14 @@
       "local": "BUL FC",
       "visitante": "Mbarara City",
       "fecha": "2026-12-22",
-      "hora": "05:00",
-      "kickoffIsoUtc": "2026-12-22T04:00:00.000Z",
-      "kickoffMs": 1797912000000,
+      "hora": "07:00",
+      "kickoffIsoUtc": "2026-12-22T06:00:00.000Z",
+      "kickoffMs": 1797919200000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "2.5": {
@@ -618,6 +637,46 @@
       }
     },
     {
+      "clave": "bahla-vs-dhofar",
+      "url": "/football/match/bahla-vs-dhofar/",
+      "liga": "Oman: Professional League Oman",
+      "ligaUrl": null,
+      "local": "Bahla",
+      "visitante": "Dhofar",
+      "fecha": "2026-12-22",
+      "hora": "07:10",
+      "kickoffIsoUtc": "2026-12-22T06:10:00.000Z",
+      "kickoffMs": 1797919800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.32,
+          "probCasaOverPct": 69,
+          "cuotaUnder": 2.88,
+          "probCasaUnderPct": 31,
+          "tip": "Over 1.5",
+          "tipCuota": 69,
+          "tipProbPct": 63
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.08,
+          "probCasaOverPct": 44,
+          "cuotaUnder": 1.64,
+          "probCasaUnderPct": 56,
+          "tip": "Under 2.5",
+          "tipCuota": 56,
+          "tipProbPct": 57
+        }
+      }
+    },
+    {
       "clave": "fc-goa-vs-mohun-bagan-sg",
       "url": "/football/match/fc-goa-vs-mohun-bagan-sg/",
       "liga": "India: Super League India",
@@ -625,14 +684,14 @@
       "local": "FC Goa",
       "visitante": "Mohun Bagan SG",
       "fecha": "2026-12-22",
-      "hora": "06:00",
-      "kickoffIsoUtc": "2026-12-22T05:00:00.000Z",
-      "kickoffMs": 1797915600000,
+      "hora": "08:00",
+      "kickoffIsoUtc": "2026-12-22T07:00:00.000Z",
+      "kickoffMs": 1797922800000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -665,35 +724,35 @@
       "local": "FC Kapaz",
       "visitante": "Sumqayit",
       "fecha": "2026-12-22",
-      "hora": "07:00",
-      "kickoffIsoUtc": "2026-12-22T06:00:00.000Z",
-      "kickoffMs": 1797919200000,
+      "hora": "09:00",
+      "kickoffIsoUtc": "2026-12-22T08:00:00.000Z",
+      "kickoffMs": 1797926400000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.28,
-          "probCasaOverPct": 71,
-          "cuotaUnder": 3.08,
-          "probCasaUnderPct": 29,
+          "cuotaOver": 1.26,
+          "probCasaOverPct": 72,
+          "cuotaUnder": 3.2,
+          "probCasaUnderPct": 28,
           "tip": "Over 1.5",
-          "tipCuota": 71,
+          "tipCuota": 72,
           "tipProbPct": 70
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.95,
-          "probCasaOverPct": 47,
-          "cuotaUnder": 1.73,
-          "probCasaUnderPct": 53,
+          "cuotaOver": 1.88,
+          "probCasaOverPct": 49,
+          "cuotaUnder": 1.79,
+          "probCasaUnderPct": 51,
           "tip": "Under 2.5",
-          "tipCuota": 53,
-          "tipProbPct": 53
+          "tipCuota": 51,
+          "tipProbPct": 50
         }
       }
     },
@@ -705,14 +764,14 @@
       "local": "Asyut Petroleum",
       "visitante": "Al Sharkeyah-ENPPI",
       "fecha": "2026-12-22",
-      "hora": "07:00",
-      "kickoffIsoUtc": "2026-12-22T06:00:00.000Z",
-      "kickoffMs": 1797919200000,
+      "hora": "09:00",
+      "kickoffIsoUtc": "2026-12-22T08:00:00.000Z",
+      "kickoffMs": 1797926400000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 180,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -745,21 +804,21 @@
       "local": "Abo Qir Semad",
       "visitante": "Wadi Degla FC",
       "fecha": "2026-12-22",
-      "hora": "07:00",
-      "kickoffIsoUtc": "2026-12-22T06:00:00.000Z",
-      "kickoffMs": 1797919200000,
+      "hora": "09:00",
+      "kickoffIsoUtc": "2026-12-22T08:00:00.000Z",
+      "kickoffMs": 1797926400000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.45,
+          "cuotaOver": 1.46,
           "probCasaOverPct": 62,
-          "cuotaUnder": 2.41,
+          "cuotaUnder": 2.38,
           "probCasaUnderPct": 38,
           "tip": "Over 1.5",
           "tipCuota": 62,
@@ -785,21 +844,21 @@
       "local": "Al Mokawloon Al Arab",
       "visitante": "Ghazl Al Mahalla",
       "fecha": "2026-12-22",
-      "hora": "10:00",
-      "kickoffIsoUtc": "2026-12-22T09:00:00.000Z",
-      "kickoffMs": 1797930000000,
+      "hora": "12:00",
+      "kickoffIsoUtc": "2026-12-22T11:00:00.000Z",
+      "kickoffMs": 1797937200000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.62,
+          "cuotaOver": 1.61,
           "probCasaOverPct": 57,
-          "cuotaUnder": 2.12,
+          "cuotaUnder": 2.13,
           "probCasaUnderPct": 43,
           "tip": "Over 1.5",
           "tipCuota": 57,
@@ -807,9 +866,9 @@
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 2.92,
+          "cuotaOver": 2.88,
           "probCasaOverPct": 31,
-          "cuotaUnder": 1.31,
+          "cuotaUnder": 1.32,
           "probCasaUnderPct": 69,
           "tip": "Under 2.5",
           "tipCuota": 69,
@@ -825,14 +884,14 @@
       "local": "FC Porto B",
       "visitante": "Sporting CP B",
       "fecha": "2026-12-22",
-      "hora": "10:00",
-      "kickoffIsoUtc": "2026-12-22T09:00:00.000Z",
-      "kickoffMs": 1797930000000,
+      "hora": "12:00",
+      "kickoffIsoUtc": "2026-12-22T11:00:00.000Z",
+      "kickoffMs": 1797937200000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -858,46 +917,6 @@
       }
     },
     {
-      "clave": "felgueiras-1932-vs-uniao-de-leiria",
-      "url": "/football/match/felgueiras-1932-vs-uniao-de-leiria/",
-      "liga": "Portugal: Liga Portugal 2",
-      "ligaUrl": null,
-      "local": "Felgueiras 1932",
-      "visitante": "Uniao de Leiria",
-      "fecha": "2026-12-22",
-      "hora": "10:00",
-      "kickoffIsoUtc": "2026-12-22T09:00:00.000Z",
-      "kickoffMs": 1797930000000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 180,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.26,
-          "probCasaOverPct": 72,
-          "cuotaUnder": 3.2,
-          "probCasaUnderPct": 28,
-          "tip": "Over 1.5",
-          "tipCuota": 72,
-          "tipProbPct": 73
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.91,
-          "probCasaOverPct": 49,
-          "cuotaUnder": 1.82,
-          "probCasaUnderPct": 51,
-          "tip": "Under 2.5",
-          "tipCuota": 51,
-          "tipProbPct": 57
-        }
-      }
-    },
-    {
       "clave": "academico-viseu-vs-braga",
       "url": "/football/match/academico-viseu-vs-braga/",
       "liga": "Portugal: Primeira Liga Portugal",
@@ -905,14 +924,14 @@
       "local": "Academico Viseu",
       "visitante": "Braga",
       "fecha": "2026-12-22",
-      "hora": "10:45",
-      "kickoffIsoUtc": "2026-12-22T09:45:00.000Z",
-      "kickoffMs": 1797932700000,
+      "hora": "12:45",
+      "kickoffIsoUtc": "2026-12-22T11:45:00.000Z",
+      "kickoffMs": 1797939900000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -938,6 +957,46 @@
       }
     },
     {
+      "clave": "cr-belouizdad-vs-js-kabylie",
+      "url": "/football/match/cr-belouizdad-vs-js-kabylie/",
+      "liga": "Algeria: Ligue 1 Algeria",
+      "ligaUrl": "/football/algeria-ligue-1/",
+      "local": "CR Belouizdad",
+      "visitante": "JS Kabylie",
+      "fecha": "2026-12-22",
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-22T12:00:00.000Z",
+      "kickoffMs": 1797940800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "1.5": {
+          "linea": "1.5",
+          "cuotaOver": 1.55,
+          "probCasaOverPct": 58,
+          "cuotaUnder": 2.17,
+          "probCasaUnderPct": 42,
+          "tip": "Over 1.5",
+          "tipCuota": 58,
+          "tipProbPct": 57
+        },
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.77,
+          "probCasaOverPct": 33,
+          "cuotaUnder": 1.37,
+          "probCasaUnderPct": 67,
+          "tip": "Under 2.5",
+          "tipCuota": 67,
+          "tipProbPct": 63
+        }
+      }
+    },
+    {
       "clave": "arsenal-academy-vs-wycombe",
       "url": "/football/match/arsenal-academy-vs-wycombe/",
       "liga": "England: EFL Trophy England",
@@ -945,34 +1004,34 @@
       "local": "Arsenal Academy",
       "visitante": "Wycombe",
       "fecha": "2026-12-22",
-      "hora": "11:00",
-      "kickoffIsoUtc": "2026-12-22T10:00:00.000Z",
-      "kickoffMs": 1797933600000,
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-22T12:00:00.000Z",
+      "kickoffMs": 1797940800000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.05,
-          "probCasaOverPct": 86,
-          "cuotaUnder": 6.7,
-          "probCasaUnderPct": 14,
+          "cuotaOver": 1.04,
+          "probCasaOverPct": 87,
+          "cuotaUnder": 7.1,
+          "probCasaUnderPct": 13,
           "tip": "Over 1.5",
-          "tipCuota": 86,
+          "tipCuota": 87,
           "tipProbPct": 83
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.28,
-          "probCasaOverPct": 71,
-          "cuotaUnder": 3.08,
-          "probCasaUnderPct": 29,
+          "cuotaOver": 1.26,
+          "probCasaOverPct": 72,
+          "cuotaUnder": 3.2,
+          "probCasaUnderPct": 28,
           "tip": "Over 2.5",
-          "tipCuota": 71,
+          "tipCuota": 72,
           "tipProbPct": 83
         }
       }
@@ -985,14 +1044,14 @@
       "local": "Crystal Palace Academy",
       "visitante": "Luton",
       "fecha": "2026-12-22",
-      "hora": "11:00",
-      "kickoffIsoUtc": "2026-12-22T10:00:00.000Z",
-      "kickoffMs": 1797933600000,
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-22T12:00:00.000Z",
+      "kickoffMs": 1797940800000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1025,14 +1084,14 @@
       "local": "Barnet",
       "visitante": "Leicester",
       "fecha": "2026-12-22",
-      "hora": "11:00",
-      "kickoffIsoUtc": "2026-12-22T10:00:00.000Z",
-      "kickoffMs": 1797933600000,
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-22T12:00:00.000Z",
+      "kickoffMs": 1797940800000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1065,14 +1124,14 @@
       "local": "Blackpool",
       "visitante": "Notts Co.",
       "fecha": "2026-12-22",
-      "hora": "11:00",
-      "kickoffIsoUtc": "2026-12-22T10:00:00.000Z",
-      "kickoffMs": 1797933600000,
+      "hora": "13:00",
+      "kickoffIsoUtc": "2026-12-22T12:00:00.000Z",
+      "kickoffMs": 1797940800000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1105,14 +1164,14 @@
       "local": "Leyton Orient",
       "visitante": "Mansfield",
       "fecha": "2026-12-22",
-      "hora": "11:45",
-      "kickoffIsoUtc": "2026-12-22T10:45:00.000Z",
-      "kickoffMs": 1797936300000,
+      "hora": "13:45",
+      "kickoffIsoUtc": "2026-12-22T12:45:00.000Z",
+      "kickoffMs": 1797943500000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1145,35 +1204,35 @@
       "local": "Frome Town",
       "visitante": "Taunton Town",
       "fecha": "2026-12-22",
-      "hora": "11:45",
-      "kickoffIsoUtc": "2026-12-22T10:45:00.000Z",
-      "kickoffMs": 1797936300000,
+      "hora": "13:45",
+      "kickoffIsoUtc": "2026-12-22T12:45:00.000Z",
+      "kickoffMs": 1797943500000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.14,
-          "probCasaOverPct": 81,
-          "cuotaUnder": 5,
-          "probCasaUnderPct": 19,
+          "cuotaOver": 1.11,
+          "probCasaOverPct": 82,
+          "cuotaUnder": 4.9,
+          "probCasaUnderPct": 18,
           "tip": "Over 1.5",
-          "tipCuota": 81,
-          "tipProbPct": 76
+          "tipCuota": 82,
+          "tipProbPct": 77
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.5,
+          "cuotaOver": 1.44,
           "probCasaOverPct": 63,
-          "cuotaUnder": 2.5,
+          "cuotaUnder": 2.43,
           "probCasaUnderPct": 37,
           "tip": "Over 2.5",
           "tipCuota": 63,
-          "tipProbPct": 60
+          "tipProbPct": 67
         }
       }
     },
@@ -1185,14 +1244,14 @@
       "local": "Inter",
       "visitante": "Lazio",
       "fecha": "2026-12-22",
-      "hora": "12:00",
-      "kickoffIsoUtc": "2026-12-22T11:00:00.000Z",
-      "kickoffMs": 1797937200000,
+      "hora": "14:00",
+      "kickoffIsoUtc": "2026-12-22T13:00:00.000Z",
+      "kickoffMs": 1797944400000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1209,7 +1268,7 @@
           "linea": "2.5",
           "cuotaOver": 1.57,
           "probCasaOverPct": 60,
-          "cuotaUnder": 2.4,
+          "cuotaUnder": 2.39,
           "probCasaUnderPct": 40,
           "tip": "Over 2.5",
           "tipCuota": 60,
@@ -1225,14 +1284,14 @@
       "local": "Estoril",
       "visitante": "Sporting CP",
       "fecha": "2026-12-22",
-      "hora": "12:45",
-      "kickoffIsoUtc": "2026-12-22T11:45:00.000Z",
-      "kickoffMs": 1797939900000,
+      "hora": "14:45",
+      "kickoffIsoUtc": "2026-12-22T13:45:00.000Z",
+      "kickoffMs": 1797947100000,
       "zonaHoraria": "Europe/Madrid",
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-21T10:56:58.094Z",
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1254,6 +1313,66 @@
           "tip": "Over 2.5",
           "tipCuota": 69,
           "tipProbPct": 69
+        }
+      }
+    },
+    {
+      "clave": "konkola-blades-vs-nkana-fc",
+      "url": "/football/match/konkola-blades-vs-nkana-fc/",
+      "liga": "Zambia: Super League Zambia",
+      "ligaUrl": "/football/zambia-1-division/",
+      "local": "Konkola Blades",
+      "visitante": "Nkana FC",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "kickoffIsoUtc": "2026-12-22T17:00:00.000Z",
+      "kickoffMs": 1797958800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": false,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.62,
+          "probCasaOverPct": 35,
+          "cuotaUnder": 1.44,
+          "probCasaUnderPct": 65,
+          "tip": "Under 2.5",
+          "tipCuota": 65,
+          "tipProbPct": 83
+        }
+      }
+    },
+    {
+      "clave": "red-arrows-vs-roan-united",
+      "url": "/football/match/red-arrows-vs-roan-united-2/",
+      "liga": "Zambia: Super League Zambia",
+      "ligaUrl": "/football/zambia-1-division/",
+      "local": "Red Arrows",
+      "visitante": "Roan United",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "kickoffIsoUtc": "2026-12-22T17:00:00.000Z",
+      "kickoffMs": 1797958800000,
+      "zonaHoraria": "Europe/Madrid",
+      "jugado": false,
+      "ordenDomCoincideSlug": true,
+      "confianzaEquipos": 200,
+      "capturadoEnUtc": "2026-12-21T21:11:23.213Z",
+      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
+      "lineas": {
+        "2.5": {
+          "linea": "2.5",
+          "cuotaOver": 2.35,
+          "probCasaOverPct": 40,
+          "cuotaUnder": 1.57,
+          "probCasaUnderPct": 60,
+          "tip": "Under 2.5",
+          "tipCuota": 60,
+          "tipProbPct": 65
         }
       }
     }
