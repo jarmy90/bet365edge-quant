@@ -1,8 +1,8 @@
 {
   "version": "ratingbet-fixtures-v1",
   "fuente": {
-    "generadoEnUtc": "2026-12-24T10:44:05.216Z",
-    "generadoEnMadrid": "jueves, 24 de diciembre de 2026, 11:44:05",
+    "generadoEnUtc": "2026-12-24T19:00:36.561Z",
+    "generadoEnMadrid": "jueves, 24 de diciembre de 2026, 20:00:36",
     "zonaHorariaNegocio": "Europe/Madrid",
     "margenMinutos": 30,
     "ventanaMaxDias": 14,
@@ -14,547 +14,35 @@
       "1.5",
       "2.5"
     ],
-    "totalPartidos": 33,
-    "totalCapturadosBrutos": 52,
-    "descartados": 19,
+    "totalPartidos": 23,
+    "totalCapturadosBrutos": 26,
+    "descartados": 3,
     "muestraDescartados": [
       {
-        "clave": "chonburi-fc-vs-pattani-fc",
-        "local": "Chonburi FC",
-        "visitante": "Pattani FC",
-        "hora": "06:00",
+        "clave": "arnett-gardens-vs-dunbeholden",
+        "local": "Arnett Gardens",
+        "visitante": "Dunbeholden",
+        "hora": "15:00",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "fajr-sepasi-vs-shams-azar-qazvin",
-        "local": "Fajr Sepasi",
-        "visitante": "Shams Azar Qazvin",
-        "hora": "06:30",
+        "clave": "mount-pleasant-vs-racing-united",
+        "local": "Mount Pleasant",
+        "visitante": "Racing United",
+        "hora": "15:00",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       },
       {
-        "clave": "kheybar-khorramabad-vs-zob-ahan",
-        "local": "Kheybar Khorramabad",
-        "visitante": "Zob Ahan",
-        "hora": "06:30",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "lamphun-warrior-vs-ratchaburi-fc",
-        "local": "Lamphun Warrior",
-        "visitante": "Ratchaburi FC",
-        "hora": "07:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "keciorengucu-vs-kocaelispor",
-        "local": "Keciorengucu",
-        "visitante": "Kocaelispor",
-        "hora": "07:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "ario-islamshahr-vs-shenavarsazi-qeshm",
-        "local": "Ario Islamshahr",
-        "visitante": "Qeshm Island",
-        "hora": "07:45",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-nasr-sc-vs-khorfakkan",
-        "local": "Al-Nasr SC",
-        "visitante": "Khorfakkan",
-        "hora": "07:50",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "paykan-vs-sepahan",
-        "local": "Paykan",
-        "visitante": "Sepahan",
-        "hora": "08:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-kahrabaa-vs-al-mosul",
-        "local": "Al Kahrabaa",
-        "visitante": "Al-Mosul",
-        "hora": "08:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "cs-sfaxien-vs-olympique-de-beja",
-        "local": "CS Sfaxien",
-        "visitante": "Olympique de Beja",
-        "hora": "08:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "corum-fk-vs-goztepe",
-        "local": "Corum FK",
-        "visitante": "Goztepe",
-        "hora": "09:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-ittihad-al-sakandary-vs-zed-fc",
-        "local": "Al Ittihad Alexandria",
-        "visitante": "ZED FC",
-        "hora": "10:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "diyala-vs-karbalaa",
-        "local": "Diyala",
-        "visitante": "Karbalaa",
-        "hora": "10:30",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-talaba-vs-erbil",
-        "local": "Al Talaba",
-        "visitante": "Erbil",
-        "hora": "10:30",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "al-ain-vs-sharjah-cultural-club",
-        "local": "Al-Ain",
-        "visitante": "Sharjah Cultural Club",
-        "hora": "10:35",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "sebat-genclik-spor-vs-trabzonspor",
-        "local": "Sebatspor",
-        "visitante": "Trabzonspor",
-        "hora": "11:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "maccabi-herzliya-vs-maccabi-yavne",
-        "local": "Maccabi Herzliya",
-        "visitante": "Maccabi Yavne",
-        "hora": "12:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "ironi-nesher-vs-maccabi-bnei-raina",
-        "local": "Ironi Nesher",
-        "visitante": "Maccabi Bnei Raina",
-        "hora": "12:00",
-        "motivo": "ya-empezado-o-inminente (margen 30min)"
-      },
-      {
-        "clave": "hapoel-ironi-acre-vs-maccabi-ahi-nazareth",
-        "local": "Hapoel Ironi Acre",
-        "visitante": "Maccabi Ahi Nazareth",
-        "hora": "12:00",
+        "clave": "chapelton-vs-molynes-united",
+        "local": "Chapelton",
+        "visitante": "Molynes United",
+        "hora": "15:00",
         "motivo": "ya-empezado-o-inminente (margen 30min)"
       }
     ],
     "incidentes": []
   },
   "partidos": [
-    {
-      "clave": "egnatia-vs-teuta-durres",
-      "url": "/football/match/egnatia-vs-teuta-durres/",
-      "liga": "Albania: Kategoria Superiore Albania",
-      "ligaUrl": null,
-      "local": "Egnatia",
-      "visitante": "Teuta Durres",
-      "fecha": "2026-12-24",
-      "hora": "12:30",
-      "kickoffIsoUtc": "2026-12-24T11:30:00.000Z",
-      "kickoffMs": 1798111800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.34,
-          "probCasaOverPct": 67,
-          "cuotaUnder": 2.78,
-          "probCasaUnderPct": 33,
-          "tip": "Over 1.5",
-          "tipCuota": 67,
-          "tipProbPct": 70
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.13,
-          "probCasaOverPct": 43,
-          "cuotaUnder": 1.61,
-          "probCasaUnderPct": 57,
-          "tip": "Under 2.5",
-          "tipCuota": 57,
-          "tipProbPct": 57
-        }
-      }
-    },
-    {
-      "clave": "fc-dinamo-city-vs-kf-tirana",
-      "url": "/football/match/fc-dinamo-city-vs-kf-tirana/",
-      "liga": "Albania: Kategoria Superiore Albania",
-      "ligaUrl": null,
-      "local": "FC Dinamo City",
-      "visitante": "KF Tirana",
-      "fecha": "2026-12-24",
-      "hora": "12:30",
-      "kickoffIsoUtc": "2026-12-24T11:30:00.000Z",
-      "kickoffMs": 1798111800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.33,
-          "probCasaOverPct": 68,
-          "cuotaUnder": 2.83,
-          "probCasaUnderPct": 32,
-          "tip": "Over 1.5",
-          "tipCuota": 68,
-          "tipProbPct": 77
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.06,
-          "probCasaOverPct": 44,
-          "cuotaUnder": 1.65,
-          "probCasaUnderPct": 56,
-          "tip": "Under 2.5",
-          "tipCuota": 56,
-          "tipProbPct": 57
-        }
-      }
-    },
-    {
-      "clave": "dodoma-jiji-fc-vs-young-africans",
-      "url": "/football/match/dodoma-jiji-fc-vs-young-africans/",
-      "liga": "Tanzania: Premier League Tanzania",
-      "ligaUrl": "/football/tanzania-premier-league/",
-      "local": "Dodoma Jiji FC",
-      "visitante": "Young Africans",
-      "fecha": "2026-12-24",
-      "hora": "12:30",
-      "kickoffIsoUtc": "2026-12-24T11:30:00.000Z",
-      "kickoffMs": 1798111800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.15,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.2,
-          "probCasaUnderPct": 21,
-          "tip": "Over 1.5",
-          "tipCuota": 79,
-          "tipProbPct": 73
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.57,
-          "probCasaOverPct": 58,
-          "cuotaUnder": 2.2,
-          "probCasaUnderPct": 42,
-          "tip": "Over 2.5",
-          "tipCuota": 58,
-          "tipProbPct": 58
-        }
-      }
-    },
-    {
-      "clave": "besiktas-vs-eskisehirspor",
-      "url": "/football/match/besiktas-vs-eskisehirspor/",
-      "liga": "Turkiye: Turkish Cup",
-      "ligaUrl": null,
-      "local": "Besiktas",
-      "visitante": "Eskisehirspor",
-      "fecha": "2026-12-24",
-      "hora": "12:30",
-      "kickoffIsoUtc": "2026-12-24T11:30:00.000Z",
-      "kickoffMs": 1798111800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.02,
-          "probCasaOverPct": 90,
-          "cuotaUnder": 9.5,
-          "probCasaUnderPct": 10,
-          "tip": "Over 1.5",
-          "tipCuota": 90,
-          "tipProbPct": 75
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.11,
-          "probCasaOverPct": 83,
-          "cuotaUnder": 5.3,
-          "probCasaUnderPct": 17,
-          "tip": "Over 2.5",
-          "tipCuota": 83,
-          "tipProbPct": null
-        }
-      }
-    },
-    {
-      "clave": "al-ahly-sc-vs-ceramica-cleopatra",
-      "url": "/football/match/al-ahly-sc-vs-ceramica-cleopatra/",
-      "liga": "Egypt: Premier League Egypt",
-      "ligaUrl": "/football/egypt-premier-league/",
-      "local": "Al Ahly SC",
-      "visitante": "Ceramica Cleopatra",
-      "fecha": "2026-12-24",
-      "hora": "13:00",
-      "kickoffIsoUtc": "2026-12-24T12:00:00.000Z",
-      "kickoffMs": 1798113600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.27,
-          "probCasaOverPct": 71,
-          "cuotaUnder": 3.14,
-          "probCasaUnderPct": 29,
-          "tip": "Over 1.5",
-          "tipCuota": 71,
-          "tipProbPct": 77
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.95,
-          "probCasaOverPct": 47,
-          "cuotaUnder": 1.73,
-          "probCasaUnderPct": 53,
-          "tip": "Under 2.5",
-          "tipCuota": 53,
-          "tipProbPct": 63
-        }
-      }
-    },
-    {
-      "clave": "future-fc-vs-petrojet",
-      "url": "/football/match/future-fc-vs-petrojet/",
-      "liga": "Egypt: Premier League Egypt",
-      "ligaUrl": "/football/egypt-premier-league/",
-      "local": "Modern Sport FC",
-      "visitante": "Suez Petrojet",
-      "fecha": "2026-12-24",
-      "hora": "13:00",
-      "kickoffIsoUtc": "2026-12-24T12:00:00.000Z",
-      "kickoffMs": 1798113600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 80,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.39,
-          "probCasaOverPct": 65,
-          "cuotaUnder": 2.59,
-          "probCasaUnderPct": 35,
-          "tip": "Over 1.5",
-          "tipCuota": 65,
-          "tipProbPct": 83
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.24,
-          "probCasaOverPct": 41,
-          "cuotaUnder": 1.55,
-          "probCasaUnderPct": 59,
-          "tip": "Under 2.5",
-          "tipCuota": 59,
-          "tipProbPct": 47
-        }
-      }
-    },
-    {
-      "clave": "raja-casablanca-vs-wydad-casablanca",
-      "url": "/football/match/raja-casablanca-vs-wydad-casablanca/",
-      "liga": "Morocco: Botola Pro Morocco",
-      "ligaUrl": null,
-      "local": "Raja Casablanca",
-      "visitante": "Wydad Casablanca",
-      "fecha": "2026-12-24",
-      "hora": "13:00",
-      "kickoffIsoUtc": "2026-12-24T12:00:00.000Z",
-      "kickoffMs": 1798113600000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": true,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.42,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.49,
-          "probCasaUnderPct": 36,
-          "tip": "Over 1.5",
-          "tipCuota": 64,
-          "tipProbPct": 70
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 2.41,
-          "probCasaOverPct": 38,
-          "cuotaUnder": 1.48,
-          "probCasaUnderPct": 62,
-          "tip": "Under 2.5",
-          "tipCuota": 62,
-          "tipProbPct": 60
-        }
-      }
-    },
-    {
-      "clave": "arnett-gardens-vs-dunbeholden",
-      "url": "/football/match/arnett-gardens-vs-dunbeholden/",
-      "liga": "Jamaica: Premier League Jamaica",
-      "ligaUrl": "/football/jamaica-premier-league/",
-      "local": "Arnett Gardens",
-      "visitante": "Dunbeholden",
-      "fecha": "2026-12-24",
-      "hora": "15:00",
-      "kickoffIsoUtc": "2026-12-24T14:00:00.000Z",
-      "kickoffMs": 1798120800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.17,
-          "probCasaOverPct": 77,
-          "cuotaUnder": 3.98,
-          "probCasaUnderPct": 23,
-          "tip": "Over 1.5",
-          "tipCuota": 77,
-          "tipProbPct": 83
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.67,
-          "probCasaOverPct": 55,
-          "cuotaUnder": 2.04,
-          "probCasaUnderPct": 45,
-          "tip": "Over 2.5",
-          "tipCuota": 55,
-          "tipProbPct": 50
-        }
-      }
-    },
-    {
-      "clave": "mount-pleasant-vs-racing-united",
-      "url": "/football/match/mount-pleasant-vs-racing-united/",
-      "liga": "Jamaica: Premier League Jamaica",
-      "ligaUrl": "/football/jamaica-premier-league/",
-      "local": "Mount Pleasant",
-      "visitante": "Racing United",
-      "fecha": "2026-12-24",
-      "hora": "15:00",
-      "kickoffIsoUtc": "2026-12-24T14:00:00.000Z",
-      "kickoffMs": 1798120800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.19,
-          "probCasaOverPct": 76,
-          "cuotaUnder": 3.78,
-          "probCasaUnderPct": 24,
-          "tip": "Over 1.5",
-          "tipCuota": 76,
-          "tipProbPct": 73
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.7,
-          "probCasaOverPct": 54,
-          "cuotaUnder": 1.99,
-          "probCasaUnderPct": 46,
-          "tip": "Over 2.5",
-          "tipCuota": 54,
-          "tipProbPct": 61
-        }
-      }
-    },
-    {
-      "clave": "chapelton-vs-molynes-united",
-      "url": "/football/match/chapelton-vs-molynes-united/",
-      "liga": "Jamaica: Premier League Jamaica",
-      "ligaUrl": "/football/jamaica-premier-league/",
-      "local": "Chapelton",
-      "visitante": "Molynes United",
-      "fecha": "2026-12-24",
-      "hora": "15:00",
-      "kickoffIsoUtc": "2026-12-24T14:00:00.000Z",
-      "kickoffMs": 1798120800000,
-      "zonaHoraria": "Europe/Madrid",
-      "jugado": false,
-      "ordenDomCoincideSlug": false,
-      "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
-      "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
-      "lineas": {
-        "1.5": {
-          "linea": "1.5",
-          "cuotaOver": 1.16,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.4,
-          "probCasaUnderPct": 21,
-          "tip": "Over 1.5",
-          "tipCuota": 79,
-          "tipProbPct": 67
-        },
-        "2.5": {
-          "linea": "2.5",
-          "cuotaOver": 1.47,
-          "probCasaOverPct": 62,
-          "cuotaUnder": 2.35,
-          "probCasaUnderPct": 38,
-          "tip": "Over 2.5",
-          "tipCuota": 62,
-          "tipProbPct": 59
-        }
-      }
-    },
     {
       "clave": "al-quwa-al-jawiya-vs-al-shorta",
       "url": "/football/match/al-quwa-al-jawiya-vs-al-shorta/",
@@ -570,7 +58,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -610,7 +98,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -650,7 +138,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -690,14 +178,14 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
           "cuotaOver": 1.14,
           "probCasaOverPct": 79,
-          "cuotaUnder": 4.4,
+          "cuotaUnder": 4.33,
           "probCasaUnderPct": 21,
           "tip": "Over 1.5",
           "tipCuota": 79,
@@ -705,9 +193,9 @@
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.56,
+          "cuotaOver": 1.57,
           "probCasaOverPct": 58,
-          "cuotaUnder": 2.15,
+          "cuotaUnder": 2.14,
           "probCasaUnderPct": 42,
           "tip": "Over 2.5",
           "tipCuota": 58,
@@ -730,24 +218,24 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
           "cuotaOver": 1.14,
-          "probCasaOverPct": 79,
-          "cuotaUnder": 4.4,
-          "probCasaUnderPct": 21,
+          "probCasaOverPct": 80,
+          "cuotaUnder": 4.45,
+          "probCasaUnderPct": 20,
           "tip": "Over 1.5",
-          "tipCuota": 79,
+          "tipCuota": 80,
           "tipProbPct": 73
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.58,
+          "cuotaOver": 1.57,
           "probCasaOverPct": 58,
-          "cuotaUnder": 2.18,
+          "cuotaUnder": 2.2,
           "probCasaUnderPct": 42,
           "tip": "Over 2.5",
           "tipCuota": 58,
@@ -770,7 +258,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -810,28 +298,28 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.19,
-          "probCasaOverPct": 76,
-          "cuotaUnder": 3.74,
-          "probCasaUnderPct": 24,
+          "cuotaOver": 1.22,
+          "probCasaOverPct": 74,
+          "cuotaUnder": 3.5,
+          "probCasaUnderPct": 26,
           "tip": "Over 1.5",
-          "tipCuota": 76,
+          "tipCuota": 74,
           "tipProbPct": 73
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.72,
-          "probCasaOverPct": 53,
-          "cuotaUnder": 1.96,
-          "probCasaUnderPct": 47,
+          "cuotaOver": 1.77,
+          "probCasaOverPct": 52,
+          "cuotaUnder": 1.9,
+          "probCasaUnderPct": 48,
           "tip": "Over 2.5",
-          "tipCuota": 53,
-          "tipProbPct": 57
+          "tipCuota": 52,
+          "tipProbPct": 50
         }
       }
     },
@@ -850,28 +338,28 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.13,
-          "probCasaOverPct": 80,
-          "cuotaUnder": 4.55,
-          "probCasaUnderPct": 20,
+          "cuotaOver": 1.21,
+          "probCasaOverPct": 75,
+          "cuotaUnder": 3.58,
+          "probCasaUnderPct": 25,
           "tip": "Over 1.5",
-          "tipCuota": 80,
+          "tipCuota": 75,
           "tipProbPct": 87
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.5,
-          "probCasaOverPct": 60,
-          "cuotaUnder": 2.28,
-          "probCasaUnderPct": 40,
+          "cuotaOver": 1.71,
+          "probCasaOverPct": 53,
+          "cuotaUnder": 1.92,
+          "probCasaUnderPct": 47,
           "tip": "Over 2.5",
-          "tipCuota": 60,
-          "tipProbPct": 73
+          "tipCuota": 53,
+          "tipProbPct": 60
         }
       }
     },
@@ -890,14 +378,14 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.22,
+          "cuotaOver": 1.23,
           "probCasaOverPct": 74,
-          "cuotaUnder": 3.5,
+          "cuotaUnder": 3.42,
           "probCasaUnderPct": 26,
           "tip": "Over 1.5",
           "tipCuota": 74,
@@ -905,12 +393,12 @@
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.81,
-          "probCasaOverPct": 51,
-          "cuotaUnder": 1.86,
-          "probCasaUnderPct": 49,
+          "cuotaOver": 1.83,
+          "probCasaOverPct": 50,
+          "cuotaUnder": 1.84,
+          "probCasaUnderPct": 50,
           "tip": "Over 2.5",
-          "tipCuota": 51,
+          "tipCuota": 50,
           "tipProbPct": 43
         }
       }
@@ -930,14 +418,14 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
           "cuotaOver": 1.12,
           "probCasaOverPct": 81,
-          "cuotaUnder": 4.65,
+          "cuotaUnder": 4.75,
           "probCasaUnderPct": 19,
           "tip": "Over 1.5",
           "tipCuota": 81,
@@ -945,13 +433,13 @@
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 1.48,
-          "probCasaOverPct": 61,
-          "cuotaUnder": 2.33,
-          "probCasaUnderPct": 39,
+          "cuotaOver": 1.45,
+          "probCasaOverPct": 62,
+          "cuotaUnder": 2.41,
+          "probCasaUnderPct": 38,
           "tip": "Over 2.5",
-          "tipCuota": 61,
-          "tipProbPct": 60
+          "tipCuota": 62,
+          "tipProbPct": 63
         }
       }
     },
@@ -970,7 +458,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "2.5": {
@@ -1000,7 +488,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1040,7 +528,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1080,7 +568,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "2.5": {
@@ -1110,14 +598,14 @@
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.55,
+          "cuotaOver": 1.56,
           "probCasaOverPct": 59,
-          "cuotaUnder": 2.23,
+          "cuotaUnder": 2.22,
           "probCasaUnderPct": 41,
           "tip": "Over 1.5",
           "tipCuota": 59,
@@ -1125,12 +613,12 @@
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 2.87,
-          "probCasaOverPct": 32,
-          "cuotaUnder": 1.34,
-          "probCasaUnderPct": 68,
+          "cuotaOver": 2.91,
+          "probCasaOverPct": 31,
+          "cuotaUnder": 1.33,
+          "probCasaUnderPct": 69,
           "tip": "Under 2.5",
-          "tipCuota": 68,
+          "tipCuota": 69,
           "tipProbPct": 70
         }
       }
@@ -1150,7 +638,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1190,27 +678,27 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.44,
-          "probCasaOverPct": 63,
-          "cuotaUnder": 2.43,
-          "probCasaUnderPct": 37,
+          "cuotaOver": 1.42,
+          "probCasaOverPct": 64,
+          "cuotaUnder": 2.49,
+          "probCasaUnderPct": 36,
           "tip": "Over 1.5",
-          "tipCuota": 63,
-          "tipProbPct": 53
+          "tipCuota": 64,
+          "tipProbPct": 57
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 2.46,
-          "probCasaOverPct": 37,
-          "cuotaUnder": 1.46,
-          "probCasaUnderPct": 63,
+          "cuotaOver": 2.38,
+          "probCasaOverPct": 39,
+          "cuotaUnder": 1.49,
+          "probCasaUnderPct": 61,
           "tip": "Under 2.5",
-          "tipCuota": 63,
+          "tipCuota": 62,
           "tipProbPct": 70
         }
       }
@@ -1230,7 +718,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": true,
       "confianzaEquipos": 100,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1270,7 +758,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1310,7 +798,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1350,7 +838,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
@@ -1390,27 +878,27 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
           "linea": "1.5",
-          "cuotaOver": 1.43,
-          "probCasaOverPct": 64,
-          "cuotaUnder": 2.55,
-          "probCasaUnderPct": 36,
+          "cuotaOver": 1.45,
+          "probCasaOverPct": 63,
+          "cuotaUnder": 2.49,
+          "probCasaUnderPct": 37,
           "tip": "Over 1.5",
-          "tipCuota": 64,
+          "tipCuota": 63,
           "tipProbPct": 60
         },
         "2.5": {
           "linea": "2.5",
-          "cuotaOver": 2.28,
-          "probCasaOverPct": 40,
-          "cuotaUnder": 1.5,
-          "probCasaUnderPct": 60,
+          "cuotaOver": 2.35,
+          "probCasaOverPct": 38,
+          "cuotaUnder": 1.47,
+          "probCasaUnderPct": 62,
           "tip": "Under 2.5",
-          "tipCuota": 60,
+          "tipCuota": 62,
           "tipProbPct": 73
         }
       }
@@ -1430,7 +918,7 @@
       "jugado": false,
       "ordenDomCoincideSlug": false,
       "confianzaEquipos": 200,
-      "capturadoEnUtc": "2026-12-24T10:44:05.216Z",
+      "capturadoEnUtc": "2026-12-24T19:00:36.561Z",
       "origen": "ratingbet.com (navegador real, zona horaria Europe/Madrid)",
       "lineas": {
         "1.5": {
